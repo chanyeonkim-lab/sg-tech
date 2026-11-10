@@ -1,5 +1,5 @@
 version: 1
-next_index: 6
+next_index: 7
 last_curated_index: 24
 topics:
 - slug: breaker-rating-cable-order
@@ -87,7 +87,8 @@ topics:
   - 누전 경보
   - 누전 감시
   - 누전 차단
-  status: pending
+  status: done
+  published_slug: 2026-11-10-leakage-alarm-and-disconnection
 - slug: floatless-electrode-level-control
   title: 플로트리스 스위치와 전극봉은 각각 어떤 역할을 하나요?
   segment: 시설관리자
