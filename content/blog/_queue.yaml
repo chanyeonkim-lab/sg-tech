@@ -1,5 +1,5 @@
 version: 1
-next_index: 12
+next_index: 7
 last_curated_index: 24
 topics:
 - slug: breaker-rating-cable-order
@@ -88,7 +88,7 @@ topics:
   - 누전 감시
   - 누전 차단
   status: done
-  published_slug: 2026-11-27-leakage-alarm-and-disconnection
+  published_slug: 2026-11-10-leakage-alarm-and-disconnection
 - slug: floatless-electrode-level-control
   title: 플로트리스 스위치와 전극봉은 각각 어떤 역할을 하나요?
   segment: 시설관리자
@@ -99,8 +99,7 @@ topics:
   - 플로트리스 스위치
   - 전극봉
   - 수위제어
-  status: done
-  published_slug: 2026-11-27-floatless-electrode-level-control
+  status: pending
 - slug: purpose-built-panel-order
   title: 맞춤 박스와 완성 분전반, 용도별 제작 상담에 필요한 정보
   segment: 제작발주자
@@ -112,8 +111,7 @@ topics:
   - 제어함체 제작
   - 목적별 분전반
   - 맞춤 박스
-  status: done
-  published_slug: 2026-11-27-purpose-built-panel-order
+  status: pending
 - slug: pump-panel-manual-auto-mode
   title: 배수펌프 제어반 수동·자동 선택 스위치의 역할
   segment: 시설관리자
@@ -124,8 +122,7 @@ topics:
   - 배수펌프 수동 자동
   - 펌프 제어반
   - 수위제어
-  status: done
-  published_slug: 2026-11-27-pump-panel-manual-auto-mode
+  status: pending
 - slug: busbar-joint-torque-document
   title: 부스바 체결 토크를 확인할 때 제조사 자료에서 볼 항목
   segment: 전기공사업체
@@ -136,8 +133,7 @@ topics:
   - 부스바 체결 토크
   - 부스바 접속
   - 제조사 체결 사양
-  status: done
-  published_slug: 2026-11-27-busbar-joint-torque-document
+  status: pending
 - slug: pump-approval-document-order
   title: 배수펌프 제어반 발주를 위한 승인도서 준비 항목
   segment: 전기공사업체
@@ -148,8 +144,7 @@ topics:
   - 배수펌프 승인도서
   - 제어반 제작승인서
   - 펌프 시퀀스도
-  status: done
-  published_slug: 2026-11-27-pump-approval-document-order
+  status: pending
 - slug: quote-without-drawings
   title: 도면 없이도 분전반 견적받는 법 — 현장 사진과 치수 7장이면 시작됩니다
   segment: 전기공사업체
@@ -292,8 +287,7 @@ topics:
   - 가설분전반 반복 발주
   - 아파트 신축
   - 대량 발주
-  status: done
-  published_slug: 2026-11-27-standardized-temp-panels-multi-site
+  status: pending
 - slug: rainy-season-underground-pump
   title: 장마철 지하 침수 대비 — 집수정 배수펌프 분전반 노후 교체 체크리스트
   segment: 건설회사

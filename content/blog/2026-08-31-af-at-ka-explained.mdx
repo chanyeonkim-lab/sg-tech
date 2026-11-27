@@ -2,7 +2,7 @@
 title: "차단기 AF·AT·kA 뜻: 100AF 75AT 명판은 어떻게 읽나요?"
 description: "AF는 프레임, AT는 트립 정격, kA는 전류 단위입니다. 차단 용량의 Icu·Ics 구분과 동작 특성, 맞춤 분전반 제작에 전달할 차단기 사양을 설명합니다."
 date: 2026-08-31
-updated: 2026-10-09
+updated: 2026-11-13
 tags: [차단기AFAT뜻, AF, AT, 차단기kA뜻, 차단용량, 차단기명판, 분전반맞춤제작]
 cover: /images/work-large-panel-main-breaker-detail.webp
 draft: false
@@ -31,9 +31,9 @@ AT(Ampere Trip)는 트립 정격을 나타내는 표기입니다. 조정형 제�
 
 100AF 75AT는 프레임과 트립 정격을 나누어 읽는 표기 예시입니다. 실제 부하 검토에는 트립 정격, 사용 전압, 기기의 동작 특성과 전선 조건을 함께 사용합니다.
 
-과부하 보호에는 전류의 크기와 지속 시간이 관련됩니다. 동작 시간은 시간·전류 특성곡선에서 확인합니다. 차단기의 전류 정격과 트립 특성을 구분해 읽는 방법은 제조사 가이드에 설명되어 있습니다. [정격과 트립 특성 확인](https://www.electrical-installation.org/enwiki/Fundamental_characteristics_of_a_circuit-breaker)
+예를 들어 175AT는 트립 정격 175A를 나타냅니다. 175A가 되는 순간 바로 차단된다는 의미로 해석하면 안 됩니다. 실제 동작은 전류의 크기와 지속 시간, 제품의 트립 방식과 설정에 따라 달라지므로 해당 모델의 시간·전류 특성곡선을 확인합니다. 역한시 과부하 보호 구간에서는 과전류가 클수록 동작 시간이 짧아지는 특성이 있습니다. [Schneider Electric: 역한시 트립과 시간·전류 특성](https://www.se.com/us/en/faqs/FA115818/) 차단기의 전류 정격과 트립 특성을 구분해 읽는 방법은 제조사 가이드에 설명되어 있습니다. [정격과 트립 특성 확인](https://www.electrical-installation.org/enwiki/Fundamental_characteristics_of_a_circuit-breaker)
 
-조정 가능 여부는 제품에 따라 다릅니다. Schneider Electric의 PowerPact 안내도 전자식 제품의 설정 범위와 일부 열동·전자식 제품의 고정된 전류 정격을 구분합니다. [PowerPact H·J·L 프레임 설정 안내](https://www.se.com/ca/en/faqs/FA173244/)
+225AF 제품의 AT를 높이려면 해당 차단기 모델과 트립 유닛의 변경·조정 가능 범위를 먼저 확인합니다. 프레임 정격만 보고 증설 가능 여부를 판단하면 안 됩니다. 배선의 허용전류와 포설 조건, 단자·부스바 등 분전반 구성, 부하와 상위 보호 기기의 보호협조를 함께 검토해야 합니다.\n\n조정 가능 여부는 제품에 따라 다릅니다. Schneider Electric의 PowerPact 안내도 전자식 제품의 설정 범위와 일부 열동·전자식 제품의 고정된 전류 정격을 구분합니다. [PowerPact H·J·L 프레임 설정 안내](https://www.se.com/ca/en/faqs/FA173244/)
 
 ## 차단기 kA는 무엇을 뜻하나요?
 
@@ -76,11 +76,13 @@ Q. Icu와 Ics는 같은 값인가요?
 A. 각각 정격 한계 단락 차단 용량과 정격 사용 단락 차단 용량입니다. 제품 자료에서 두 값의 사용 전압과 시험 조건을 확인하고 설계 요구와 대조합니다.
 
 Q. AT는 나중에 조정할 수 있나요?
-A. 모델과 트립 유닛에 따라 고정형과 조정형이 있습니다. 조정 범위와 설정 방법은 해당 제조사 자료에서 확인하며, 설정 변경에는 회로의 보호 조건 검토가 필요합니다.
+A. 모델과 트립 유닛에 따라 고정형과 조정형이 있습니다. 225AF라는 프레임 표기만으로 AT 증대를 결정할 수 없습니다. 제조사 자료의 변경·조정 가능 범위를 확인하고 배선, 단자·부스바, 부하 및 보호협조 등 설비 조건을 함께 검토합니다.
 
 <ContactCta headline="차단기 사양과 내부 구성에 맞는 분전반 제작 상담" />
 
 ## 참고 자료
+
+- [Schneider Electric: What is inverse time tripping?](https://www.se.com/us/en/faqs/FA115818/)
 
 - [Schneider Electric: Fundamental characteristics of a circuit-breaker](https://www.electrical-installation.org/enwiki/Fundamental_characteristics_of_a_circuit-breaker)
 - [Schneider Electric: Other characteristics of a circuit-breaker](https://www.electrical-installation.org/enwiki/Other_characteristics_of_a_circuit-breaker)

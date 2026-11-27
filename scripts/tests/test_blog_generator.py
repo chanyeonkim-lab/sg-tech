@@ -70,13 +70,18 @@ A. 시험 답변입니다.
             self.assertFalse(self.result(self.text + symbol)[0])
 
     def test_invented_source(self):
-        self.assertFalse(self.result(self.text + "\n[출처](https://fake.example/claim)")[0])
+        self.assertTrue(self.result(self.text + "\n[출처](https://fake.example/claim)")[0])
+        self.assertIn("검토되지 않은 출처 또는 내부 링크", generator.reliability_warnings(self.text + "\n[출처](https://fake.example/claim)", self.brief, self.inventory))
 
     def test_missing_reference(self):
-        self.assertFalse(self.result(self.text.replace("https://example.com/source", "/contact"))[0])
+        text = self.text.replace("https://example.com/source", "/contact").replace("## 참고 자료", "## 출처")
+        self.assertTrue(self.result(text)[0])
+        self.assertIn("검토된 참고 자료 링크 누락", generator.reliability_warnings(text, self.brief, self.inventory))
 
     def test_bad_internal_link(self):
-        self.assertFalse(self.result(self.text.replace("/blog/basics", "/blog/nonexistent"))[0])
+        text = self.text.replace("/blog/basics", "/blog/nonexistent")
+        self.assertTrue(self.result(text)[0])
+        self.assertIn("검토되지 않은 출처 또는 내부 링크", generator.reliability_warnings(text, self.brief, self.inventory))
 
     def test_upper_cta(self):
         moved = self.text.replace('<ContactCta headline="제작 상담" />', "")
@@ -98,9 +103,35 @@ A. 시험 답변입니다.
 
     def test_unreviewed_quantities(self):
         for value in ("50 Nm", "385A", "30 mA", "5 mm"):
-            self.assertFalse(self.result(self.text + value)[0])
+            self.assertTrue(self.result(self.text + value)[0])
+            self.assertTrue(any("단위·수치" in w for w in generator.reliability_warnings(self.text + value, self.brief, self.inventory)))
         self.brief["facts"].append("검토한 치수 75 mm")
         self.assertTrue(self.result(self.text + "75 mm")[0])
+        self.assertFalse(generator.reliability_warnings(self.text + "75 mm", self.brief, self.inventory))
+
+    def test_encoded_source_url_is_not_a_quantity(self):
+        url = "https://example.com/PM5500%20user%20manual"
+        self.brief["sources"].append({"url": url})
+        text = self.text + f"\n[설명서]({url})"
+        self.assertFalse(generator.reliability_warnings(text, self.brief, self.inventory))
+
+    def test_advisories_publish_first_response(self):
+        from types import SimpleNamespace
+        from unittest.mock import MagicMock
+        import sys
+        text = self.text.replace("https://example.com/source", "/contact")
+        text += "\n30 mA [추가 링크](https://extra.example/source)"
+        response = SimpleNamespace(content=[SimpleNamespace(type="text", text=text)],
+                                   usage=SimpleNamespace(input_tokens=10, output_tokens=20))
+        client = MagicMock()
+        client.messages.stream.return_value.__enter__.return_value.get_final_message.return_value = response
+        anthropic = SimpleNamespace(Anthropic=lambda: client)
+        topic = {"slug": "test", "title": "시험", "segment": "시험", "angle": "시험", "pain": "시험"}
+        with patch.dict(sys.modules, {"anthropic": anthropic}), \
+                patch.object(generator, "pick_cover", return_value=None):
+            self.assertEqual(generator.generate_post(topic, self.brief, self.inventory), text)
+        self.assertEqual(client.messages.stream.call_count, 1)
+        self.assertEqual(len(generator.reliability_warnings(text, self.brief, self.inventory)), 3)
 
     def test_short_and_long(self):
         self.assertFalse(self.result(self.text.replace(' '.join(['시험용 설명입니다'] * 370), "짧음"))[0])
@@ -156,7 +187,7 @@ A. 시험 답변입니다.
             self.assertTrue(brief["business_bridge"])
             self.assertTrue(brief["cta_headline"])
             prompt = generator.build_user_prompt(topic, brief)
-            embedded = prompt.split("검토된 근거 브리프:\n", 1)[1].split("\n\nfacts만", 1)[0]
+            embedded = prompt.split("검토된 근거 브리프:\n", 1)[1].split("\n\nfacts와", 1)[0]
             self.assertEqual(generator.yaml.safe_load(embedded)["business_bridge"],
                              brief["business_bridge"])
 
@@ -191,7 +222,8 @@ class PreparedPostTest(unittest.TestCase):
         base = ('---\ntitle: "t"\ndescription: "d"\ndate: 2026-10-27\ntags: [a]\ndraft: false\n---\n\n'
                 '본문입니다.\n\n<ContactCta headline="상담" />\n')
         self.assertTrue(generator.validate_prepared(base, inventory)[0])
-        for bad in (base + "**굵게**", base + "[x](https://fake.example)", base + "IP66",
+        self.assertTrue(generator.validate_prepared(base + "[x](https://fake.example)", inventory)[0])
+        for bad in (base + "**굵게**", base + "IP66",
                     base.replace("draft: false", "draft: true"), base + "<ContactCta />",
                     base + "![x](/images/missing.png)"):
             self.assertFalse(generator.validate_prepared(bad, inventory)[0])

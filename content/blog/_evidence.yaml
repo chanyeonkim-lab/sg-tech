@@ -253,26 +253,3 @@ briefs:
       - title: 송도 배수펌프 제어반 구성과 승인도서 12종 준비
         url: https://www.sg-powertech.com/blog/2026-10-08-songdo-pump-panel-technical
         scope: 사용자가 직접 제공한 승인도서 준비 목록과 제작 범위
-  standardized-temp-panels-multi-site:
-    status: reviewed
-    reviewed_on: 2026-11-27
-    review_by: 2027-02-26
-    question: 여러 현장·여러 층에 가설분전반을 반복 발주할 때 사양 재설명을 줄이는 방법은 무엇인가요?
-    business_bridge: 에스지기전은 건설 현장의 반복 발주 요청을 받는다. 처음 상담에서 용도·회로 구성·수량을 한 번 정리하면 이후 발주 때 같은 내용을 다시 보내지 않아도 된다.
-    cta_headline: 반복 발주에 맞는 가설분전반 표준 사양 상담
-    facts:
-      - 에스지기전은 맞춤 사이즈 박스와 다양한 목적의 분전반·제어반을 맞춤 제조한다. 사용자가 직접 확인한 사업 범위다.
-      - 가설분전반은 건설 현장에서 임시 전력을 공급하는 목적으로 쓰이며, 현장별 부하 구성과 회로 수요에 맞춰 사양이 달라진다.
-      - 반복 발주에서는 처음 확정한 사양서나 도면을 다음 발주에 그대로 참조하면 사양 재설명 없이 진행할 수 있다.
-      - 발주처마다 현장 조건이 다르면 공통 항목과 현장별로 달라지는 항목을 구분해 정리하면 주문 오류가 줄어든다.
-    restrictions:
-      - 특정 회로 수·전류 용량·규격을 모든 가설분전반의 표준이라고 단정하지 않는다.
-      - 납기나 가격 조건을 약속하지 않는다.
-      - 아파트 신축 외에 사용자가 확인하지 않은 현장 유형을 사례로 추가하지 않는다.
-    sources:
-      - title: 도면 없이도 분전반 견적받는 법
-        url: https://www.sg-powertech.com/blog/2026-08-30-quote-without-drawings
-        scope: 사용자가 확인한 현장 사진·치수 기반 발주 상담 방식
-      - title: 맞춤 분전함 사이즈, 외형 치수와 내부 공간은 어떻게 전달하나요?
-        url: https://www.sg-powertech.com/blog/2026-10-13-custom-box-size-order
-        scope: 사용자가 확인한 함체 치수·공급 범위 전달 방식
