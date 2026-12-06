@@ -276,3 +276,256 @@ briefs:
       - title: "Schneider Electric: General method for cable sizing"
         url: https://www.electrical-installation.org/enwiki/General_method_for_cable_sizing
         scope: 케이블 종류와 설치 조건에 맞는 전선 선정 원리
+  smps-input-output-order:
+    status: reviewed
+    reviewed_on: 2026-12-06
+    review_by: 2027-03-06
+    question: 전광판 SMPS 출력 용량과 입력 전원, 발주할 때 어떻게 구분하나요?
+    facts:
+    - SMPS의 AC 입력과 DC 출력은 사양서에서 구분한다. 입력 검토에는 효율과 역률 등 해당 모델의 조건이 관련된다.
+    - 사용자는 LED전광판용 SMPS함·분전반의 실제 납품을 확인했다. 별도 수정 중인 사례의 세부 사양은 복사하지 않는다.
+    business_bridge: 에스지기전의 맞춤 함체·분전반 제작에 필요한 모델·부하·설치 공간·공급 범위를 구체적으로 전달하는 방법을 설명한다.
+    cta_headline: 기기·설치 조건에 맞는 분전반·함체 제작 상담
+    restrictions:
+    - 출력 합계를 차단기 전류로 바로 바꾸는 혼동을 해결하고 입력·출력 명판 전달법에 집중한다. 기존 SMPS 회로분리·발열관리 글을 반복하지 않는다.
+    - 제목·본문에 가격·전표 원본·상세 현장 주소·담당자 정보를 공개하지 않는다.
+    - 국내 법정 의무·수치·인증·합격·설치공사 서비스를 추정하지 않는다. 해외 자료는 원리 참고임을 구분한다.
+    - 기존 글의 수치·미검토 주장을 새 근거로 복사하지 않는다. 아래 질문 범위에 집중하고 원문과 기존 링크를 참고한다.
+    sources:
+    - title: 'MEAN WELL: FAQ'
+      url: https://www.meanwell.com/qa.aspx
+      scope: 제조사 제품의 입력·출력·효율·역률을 구분해 읽는 원리. SG 납품 브랜드의 증거가 아님
+    - title: 'Schneider Electric: Installed power (kW)'
+      url: https://www.electrical-installation.org/enwiki/Installed_power_%28kW%29
+      scope: 기기 정격과 실제 입력·운전 부하의 구분
+  factory-distribution-control-specs:
+    status: reviewed
+    reviewed_on: 2026-12-06
+    review_by: 2027-03-06
+    question: 공장용 분전반과 제어반, 제작 사양은 어떻게 나눠 전달하나요?
+    facts:
+    - 분전 회로의 전원·부하 요구와 모터 제어 회로의 개폐·운전 요구를 구분해 발주한다. 이는 제작 상담 입력 항목이다.
+    - 사용자는 포스코퓨처엠 공장용 분전반·제어반의 실제 납품을 확인했다. 공유 문서는 견적서이며 최종 납품의 세부 사양을 추정하지 않는다.
+    business_bridge: 에스지기전의 맞춤 함체·분전반 제작에 필요한 모델·부하·설치 공간·공급 범위를 구체적으로 전달하는 방법을 설명한다.
+    cta_headline: 기기·설치 조건에 맞는 분전반·함체 제작 상담
+    restrictions:
+    - 분전반과 제어반의 발주 입력을 비교한다. 현장 설치·교체·동력배선 공사 서비스를 약속하지 않는다.
+    - 제목·본문에 가격·전표 원본·상세 현장 주소·담당자 정보를 공개하지 않는다.
+    - 국내 법정 의무·수치·인증·합격·설치공사 서비스를 추정하지 않는다. 해외 자료는 원리 참고임을 구분한다.
+    - 기존 글의 수치·미검토 주장을 새 근거로 복사하지 않는다. 아래 질문 범위에 집중하고 원문과 기존 링크를 참고한다.
+    sources:
+    - title: 'Schneider Electric: Selection of a circuit-breaker'
+      url: https://www.electrical-installation.org/enwiki/Selection_of_a_circuit-breaker
+      scope: 부하·접속 도체·적용 환경·보호협조를 함께 검토하는 기기 선정 원리
+    - title: 'Schneider Electric: Basic motor protection scheme'
+      url: https://www.electrical-installation.org/enwiki/Basic_motor_protection_scheme%3A_circuit-breaker_%2B_contactor_%2B_thermal_relay
+      scope: 모터 회로의 보호·개폐 기기 조합과 기능 구분
+  amr-charger-main-branch-order:
+    status: reviewed
+    reviewed_on: 2026-12-06
+    review_by: 2027-03-06
+    question: AMR 충전기 전원용 분전반, 메인반과 분기반 발주 정보를 어떻게 정리하나요?
+    facts:
+    - 사용자 제공 평택 AMR 충전기 전원공급 건의 거래명세서에 L-M, L-M-1, L-M-2 표기와 차단기·커버·명판 구성이 있다. 실제 납품을 사용자가 확인했다.
+    - 충전기별 입력 명판·수량·위치와 동시 사용 조건을 정리하면 메인·분기반 제작 요구를 전달하기 좋다.
+    business_bridge: 에스지기전의 맞춤 함체·분전반 제작에 필요한 모델·부하·설치 공간·공급 범위를 구체적으로 전달하는 방법을 설명한다.
+    cta_headline: 기기·설치 조건에 맞는 분전반·함체 제작 상담
+    restrictions:
+    - 일반 차량용 충전기와 AMR 충전기를 동일 모델·규격으로 다루지 않는다. 실제 전원 계통도·회로 연결·선정값을 추정하지 않는다.
+    - 제목·본문에 가격·전표 원본·상세 현장 주소·담당자 정보를 공개하지 않는다.
+    - 국내 법정 의무·수치·인증·합격·설치공사 서비스를 추정하지 않는다. 해외 자료는 원리 참고임을 구분한다.
+    - 기존 글의 수치·미검토 주장을 새 근거로 복사하지 않는다. 아래 질문 범위에 집중하고 원문과 기존 링크를 참고한다.
+    sources:
+    - title: 'Schneider Electric: Installed power (kW)'
+      url: https://www.electrical-installation.org/enwiki/Installed_power_%28kW%29
+      scope: 기기 정격과 실제 입력·운전 부하의 구분
+    - title: 'Schneider Electric: Selection of a circuit-breaker'
+      url: https://www.electrical-installation.org/enwiki/Selection_of_a_circuit-breaker
+      scope: 부하·접속 도체·적용 환경·보호협조를 함께 검토하는 기기 선정 원리
+  panel-door-exterior-check:
+    status: reviewed
+    reviewed_on: 2026-12-06
+    review_by: 2027-03-06
+    question: 분전반 문을 열기 전에 보는 외함·주변 물기·접근 공간
+    facts:
+    - HSE는 설비의 안전 판단을 전문 역량을 갖춘 사람의 검사·시험으로 확인하도록 안내한다.
+    - 일반 사용자의 외관 관찰과 내부 전문 점검은 범위를 구분한다. 파손·물기 등 위험이 의심되는 설비는 접근을 제한하고 담당자에게 알린다.
+    business_bridge: 에스지기전의 맞춤 함체·분전반 제작에 필요한 모델·부하·설치 공간·공급 범위를 구체적으로 전달하는 방법을 설명한다.
+    cta_headline: 기기·설치 조건에 맞는 분전반·함체 제작 상담
+    restrictions:
+    - 일반 사용자가 문을 열거나 충전부를 만지게 하지 않는다. 작업공간 법정 수치·점검 주기를 만들지 않는다. 외부에서 관찰 가능한 항목과 전문 점검 요청에 한정한다.
+    - 제목·본문에 가격·전표 원본·상세 현장 주소·담당자 정보를 공개하지 않는다.
+    - 국내 법정 의무·수치·인증·합격·설치공사 서비스를 추정하지 않는다. 해외 자료는 원리 참고임을 구분한다.
+    - 기존 글의 수치·미검토 주장을 새 근거로 복사하지 않는다. 아래 질문 범위에 집중하고 원문과 기존 링크를 참고한다.
+    sources:
+    - title: 'HSE: Frequently asked questions about electrical safety'
+      url: https://www.hse.gov.uk/electricity/faq.htm
+      scope: 설비 안전 판단과 위험 의심 시 유자격자 점검 의뢰 원칙. 영국 자료이며 국내 법규가 아님
+    - title: 'HSE: Work using electrically powered equipment'
+      url: https://www.hse.gov.uk/electricity/electricequip.htm
+      scope: 손상된 설비·전원 사용 중단과 사용 환경·전원 적합성 확인의 일반 원칙
+  voltage-drop-route-information:
+    status: reviewed
+    reviewed_on: 2026-12-06
+    review_by: 2027-03-06
+    question: 전선 길이가 길면 왜 굵기 검토가 달라지나요? 전압강하와 배선 거리
+    facts:
+    - 정상 부하의 전압강하 검토에는 전류, 케이블 길이와 도체의 저항·리액턴스, 역률과 회로 구성이 관련된다.
+    - 제작 상담에는 전원 연결 지점에서 부하까지의 실제 배선 경로와 적용 케이블 정보를 함께 전달한다.
+    business_bridge: 에스지기전의 맞춤 함체·분전반 제작에 필요한 모델·부하·설치 공간·공급 범위를 구체적으로 전달하는 방법을 설명한다.
+    cta_headline: 기기·설치 조건에 맞는 분전반·함체 제작 상담
+    restrictions:
+    - 기존 허용전류표 글에서 분리된 배선 거리 질문을 다룬다. 임의 거리별 SQ 추천표·공통 허용 전압강하 비율·확인하지 않은 계산 예제를 넣지 않는다.
+    - 제목·본문에 가격·전표 원본·상세 현장 주소·담당자 정보를 공개하지 않는다.
+    - 국내 법정 의무·수치·인증·합격·설치공사 서비스를 추정하지 않는다. 해외 자료는 원리 참고임을 구분한다.
+    - 기존 글의 수치·미검토 주장을 새 근거로 복사하지 않는다. 아래 질문 범위에 집중하고 원문과 기존 링크를 참고한다.
+    sources:
+    - title: 'Schneider Electric: Calculation of voltage drop in steady load conditions'
+      url: https://www.electrical-installation.org/enwiki/Calculation_of_voltage_drop_in_steady_load_conditions
+      scope: 전압강하 검토에 관련되는 케이블 길이·전류·도체 조건
+  factory-line-expansion-panel-order:
+    status: reviewed
+    reviewed_on: 2026-12-06
+    review_by: 2027-03-06
+    question: 공장 생산라인을 늘릴 때 분전반 제작 업체에 보낼 자료
+    facts:
+    - 사용자는 공장용 분전반의 실제 납품을 확인했다.
+    - 추가 기기 명판·운전 방식, 기존 전원 조건, 설치 공간과 필요한 분기 회로를 정리하면 증설용 분전반 제작 검토를 돕는다.
+    business_bridge: 에스지기전의 맞춤 함체·분전반 제작에 필요한 모델·부하·설치 공간·공급 범위를 구체적으로 전달하는 방법을 설명한다.
+    cta_headline: 기기·설치 조건에 맞는 분전반·함체 제작 상담
+    restrictions:
+    - 기존 부하 명판 개념 글과 달리 기존 설비와 증설 요구를 구분하는 발주 표에 집중한다. 예비 공간만으로 증설 가능하다고 보장하거나 공통 여유율을 추천하지 않는다.
+    - 제목·본문에 가격·전표 원본·상세 현장 주소·담당자 정보를 공개하지 않는다.
+    - 국내 법정 의무·수치·인증·합격·설치공사 서비스를 추정하지 않는다. 해외 자료는 원리 참고임을 구분한다.
+    - 기존 글의 수치·미검토 주장을 새 근거로 복사하지 않는다. 아래 질문 범위에 집중하고 원문과 기존 링크를 참고한다.
+    sources:
+    - title: 'Schneider Electric: Installed power (kW)'
+      url: https://www.electrical-installation.org/enwiki/Installed_power_%28kW%29
+      scope: 기기 정격과 실제 입력·운전 부하의 구분
+    - title: 'Schneider Electric: Selection of a circuit-breaker'
+      url: https://www.electrical-installation.org/enwiki/Selection_of_a_circuit-breaker
+      scope: 부하·접속 도체·적용 환경·보호협조를 함께 검토하는 기기 선정 원리
+  damaged-terminal-panel-consultation:
+    status: reviewed
+    reviewed_on: 2026-12-06
+    review_by: 2027-03-06
+    question: 분전반 타는 냄새·변색을 발견했다면 전문 점검과 제작 상담에 무엇을 전달하나요?
+    facts:
+    - 손상·안전 이상이 의심되는 전원은 사용을 계속하기 전에 전문 담당자의 확인이 필요하다. HSE는 안전하게 할 수 있을 때 전원을 끄고 접근을 막아 유자격자에게 의뢰하도록 안내한다.
+    - 변색만으로 원인·잔여 수명·즉시 교체 범위를 확정하지 않는다. 전문 점검 결과와 기기 모델·기존 배치 자료를 제작 상담에 전달한다.
+    business_bridge: 에스지기전의 맞춤 함체·분전반 제작에 필요한 점검 결과와 기기·함체 교체 요구를 정리한다.
+    cta_headline: 기기·설치 조건에 맞는 분전반·함체 제작 상담
+    restrictions:
+    - 내부를 열어 사진을 찍거나 직접 단자를 조이고 청소·통전 시험하게 하지 않는다. 냄새가 있으면 화재 직전이라고 단정하지 않는다. 전문 점검 후 교체 부품·함체의 제작 정보 정리에 집중한다.
+    - 제목·본문에 가격·전표 원본·상세 현장 주소·담당자 정보를 공개하지 않는다.
+    - 국내 법정 의무·수치·인증·합격·설치공사 서비스를 추정하지 않는다. 해외 자료는 원리 참고임을 구분한다.
+    - 기존 글의 수치·미검토 주장을 새 근거로 복사하지 않는다. 아래 질문 범위에 집중하고 원문과 기존 링크를 참고한다.
+    sources:
+    - title: 'HSE: Frequently asked questions about electrical safety'
+      url: https://www.hse.gov.uk/electricity/faq.htm
+      scope: 설비 안전 판단과 위험 의심 시 유자격자 점검 의뢰 원칙. 영국 자료이며 국내 법규가 아님
+    - title: 'HSE: Work using electrically powered equipment'
+      url: https://www.hse.gov.uk/electricity/electricequip.htm
+      scope: 손상된 설비·전원 사용 중단과 사용 환경·전원 적합성 확인의 일반 원칙
+  bakery-cafe-equipment-circuit-order:
+    status: reviewed
+    reviewed_on: 2026-12-06
+    review_by: 2027-03-06
+    question: 베이커리·카페 분전반, 오븐·냉장고·커피머신 목록을 어떻게 정리하나요?
+    facts:
+    - 사용자는 베이커리·카페용 분전반의 실제 납품을 확인했다.
+    - 가열·냉장·판매 장비별 모델 명판과 수량, 동시 사용 조건을 구분하면 필요한 분기 회로를 정리하기 좋다.
+    business_bridge: 에스지기전의 맞춤 함체·분전반 제작에 필요한 모델·부하·설치 공간·공급 범위를 구체적으로 전달하는 방법을 설명한다.
+    cta_headline: 기기·설치 조건에 맞는 분전반·함체 제작 상담
+    restrictions:
+    - 설비별 입력·운영시간을 정리하는 발주표에 집중한다. 모든 카페에 같은 용량·회로 수를 추천하지 않는다. 기존 사례에 없는 장비를 실제 납품 구성이라고 만들지 않는다.
+    - 제목·본문에 가격·전표 원본·상세 현장 주소·담당자 정보를 공개하지 않는다.
+    - 국내 법정 의무·수치·인증·합격·설치공사 서비스를 추정하지 않는다. 해외 자료는 원리 참고임을 구분한다.
+    - 기존 글의 수치·미검토 주장을 새 근거로 복사하지 않는다. 아래 질문 범위에 집중하고 원문과 기존 링크를 참고한다.
+    sources:
+    - title: 'Schneider Electric: Installed power (kW)'
+      url: https://www.electrical-installation.org/enwiki/Installed_power_%28kW%29
+      scope: 기기 정격과 실제 입력·운전 부하의 구분
+    - title: 'Schneider Electric: Selection of a circuit-breaker'
+      url: https://www.electrical-installation.org/enwiki/Selection_of_a_circuit-breaker
+      scope: 부하·접속 도체·적용 환경·보호협조를 함께 검토하는 기기 선정 원리
+  sus-empty-enclosure-complete-panel:
+    status: reviewed
+    reviewed_on: 2026-12-06
+    review_by: 2027-03-06
+    question: SUS함만 주문할 때와 스테인리스 분전반을 주문할 때 필요한 정보
+    facts:
+    - 사용자는 경기대학교 건물 SUS함과 배수펌프용 분전반의 실제 납품을 확인했다.
+    - 함체만 제작하는 주문에는 외형·취부·타공 요구를, 완성 분전반에는 기기·배선·전원 요구를 함께 전달한다.
+    business_bridge: 에스지기전의 맞춤 함체·분전반 제작에 필요한 모델·부하·설치 공간·공급 범위를 구체적으로 전달하는 방법을 설명한다.
+    cta_headline: 기기·설치 조건에 맞는 분전반·함체 제작 상담
+    restrictions:
+    - SUS 재질의 함체 가공과 내부 기기 취부 발주 항목에 집중한다. 기존 맞춤박스 개념 글을 반복하지 않는다. 재질 등급·판 두께·방수·부식 성능을 추정하거나 보장하지 않는다.
+    - 제목·본문에 가격·전표 원본·상세 현장 주소·담당자 정보를 공개하지 않는다.
+    - 국내 법정 의무·수치·인증·합격·설치공사 서비스를 추정하지 않는다. 해외 자료는 원리 참고임을 구분한다.
+    - 기존 글의 수치·미검토 주장을 새 근거로 복사하지 않는다. 아래 질문 범위에 집중하고 원문과 기존 링크를 참고한다.
+    sources:
+    - title: 'Schneider Electric: Selection of a circuit-breaker'
+      url: https://www.electrical-installation.org/enwiki/Selection_of_a_circuit-breaker
+      scope: 부하·접속 도체·적용 환경·보호협조를 함께 검토하는 기기 선정 원리
+  pump-motor-contactor-protection-role:
+    status: reviewed
+    reviewed_on: 2026-12-06
+    review_by: 2027-03-06
+    question: 펌프 제어반의 차단기·전자접촉기·과부하 보호기기는 어떤 역할을 하나요?
+    facts:
+    - Schneider Electric은 모터 회로의 제어·보호에 차단기·접촉기·열동계전기를 조합하는 구성을 설명한다. 적용 기기의 조합과 특성을 함께 확인한다.
+    - 사용자는 배수펌프·오배수펌프 제어반의 실제 납품을 확인했다. 모델별 기기 요구와 운전·경보 요구를 구분해 상담한다.
+    business_bridge: 에스지기전의 맞춤 함체·분전반 제작에 필요한 모델·부하·설치 공간·공급 범위를 구체적으로 전달하는 방법을 설명한다.
+    cta_headline: 기기·설치 조건에 맞는 분전반·함체 제작 상담
+    restrictions:
+    - 열동계전기의 원리를 모든 전자식 계전기의 세부 기능과 같다고 쓰지 않는다. EOCR 모델의 미확인 결상·역상 기능을 보장하지 않는다. 배선도·기동법·보호 설정값을 임의 제시하지 않는다.
+    - 제목·본문에 가격·전표 원본·상세 현장 주소·담당자 정보를 공개하지 않는다.
+    - 국내 법정 의무·수치·인증·합격·설치공사 서비스를 추정하지 않는다. 해외 자료는 원리 참고임을 구분한다.
+    - 기존 글의 수치·미검토 주장을 새 근거로 복사하지 않는다. 아래 질문 범위에 집중하고 원문과 기존 링크를 참고한다.
+    sources:
+    - title: 'Schneider Electric: Basic motor protection scheme'
+      url: https://www.electrical-installation.org/enwiki/Basic_motor_protection_scheme%3A_circuit-breaker_%2B_contactor_%2B_thermal_relay
+      scope: 모터 회로의 보호·개폐 기기 조합과 기능 구분
+  panel-spare-circuits-space-order:
+    status: reviewed
+    reviewed_on: 2026-12-06
+    review_by: 2027-03-06
+    question: 분전반 예비 회로와 빈 공간, 추가 장비를 위해 무엇을 남겨야 하나요?
+    facts:
+    - 향후 장비 추가 요구는 기기·부하·회로와 설치 공간으로 구분해 발주 때 정리한다. 이는 제작 상담 항목이다.
+    - 기기 선정에는 접속 도체·사용 부하·적용 환경과 보호협조가 관련되므로 빈 공간만으로 사용 가능한 용량을 결정하지 않는다.
+    business_bridge: 에스지기전의 맞춤 함체·분전반 제작에 필요한 모델·부하·설치 공간·공급 범위를 구체적으로 전달하는 방법을 설명한다.
+    cta_headline: 기기·설치 조건에 맞는 분전반·함체 제작 상담
+    restrictions:
+    - 회로와 물리적 공간의 차이에 집중한다. 공장 증설 글의 자료 전체를 반복하지 않는다. 공통 예비율·필수 예비 회로 수·임의 이격거리를 만들지 않는다.
+    - 제목·본문에 가격·전표 원본·상세 현장 주소·담당자 정보를 공개하지 않는다.
+    - 국내 법정 의무·수치·인증·합격·설치공사 서비스를 추정하지 않는다. 해외 자료는 원리 참고임을 구분한다.
+    - 기존 글의 수치·미검토 주장을 새 근거로 복사하지 않는다. 아래 질문 범위에 집중하고 원문과 기존 링크를 참고한다.
+    sources:
+    - title: 'Schneider Electric: Selection of a circuit-breaker'
+      url: https://www.electrical-installation.org/enwiki/Selection_of_a_circuit-breaker
+      scope: 부하·접속 도체·적용 환경·보호협조를 함께 검토하는 기기 선정 원리
+  construction-panel-water-damage-order:
+    status: reviewed
+    reviewed_on: 2026-12-06
+    review_by: 2027-03-06
+    question: 건설현장 가설분전반, 물기·외함 손상과 설치 조건을 어떻게 전달하나요?
+    facts:
+    - 장비와 전원은 사용 환경에 적합하고 손상이 없는지 확인해야 한다. HSE는 의심되는 손상 전원을 확인 없이 사용하지 않도록 안내한다.
+    - 사용자는 가설분전반을 실제 납품한 사실을 확인했다. 설치 장소·물 노출·취부·인입 방향 요구를 정리하면 함체와 기기 제작 범위를 검토하기 좋다.
+    business_bridge: 에스지기전의 맞춤 함체·분전반 제작에 필요한 모델·부하·설치 공간·공급 범위를 구체적으로 전달하는 방법을 설명한다.
+    cta_headline: 기기·설치 조건에 맞는 분전반·함체 제작 상담
+    restrictions:
+    - 손상된 반의 현장 보수 방법을 안내하지 않는다. 물기가 있는 설비를 만지거나 덮개만 씌우고 재사용하게 하지 않는다. IP 등급·방수 시험 실적을 보장하지 않는다. 일반 행사장 글과 달리 건설현장
+      사용환경 전달에 집중한다.
+    - 제목·본문에 가격·전표 원본·상세 현장 주소·담당자 정보를 공개하지 않는다.
+    - 국내 법정 의무·수치·인증·합격·설치공사 서비스를 추정하지 않는다. 해외 자료는 원리 참고임을 구분한다.
+    - 기존 글의 수치·미검토 주장을 새 근거로 복사하지 않는다. 아래 질문 범위에 집중하고 원문과 기존 링크를 참고한다.
+    sources:
+    - title: 'HSE: Work using electrically powered equipment'
+      url: https://www.hse.gov.uk/electricity/electricequip.htm
+      scope: 손상된 설비·전원 사용 중단과 사용 환경·전원 적합성 확인의 일반 원칙
+    - title: 'HSE: Frequently asked questions about electrical safety'
+      url: https://www.hse.gov.uk/electricity/faq.htm
+      scope: 설비 안전 판단과 위험 의심 시 유자격자 점검 의뢰 원칙. 영국 자료이며 국내 법규가 아님

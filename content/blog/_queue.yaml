@@ -1,5 +1,5 @@
 version: 1
-next_index: 7
+next_index: 25
 last_curated_index: 24
 topics:
 - slug: breaker-rating-cable-order
@@ -294,6 +294,138 @@ topics:
   - 대량 발주
   status: done
   published_slug: 2026-11-27-standardized-temp-panels-multi-site
+- slug: smps-input-output-order
+  title: 전광판 SMPS 출력 용량과 입력 전원, 발주할 때 어떻게 구분하나요?
+  segment: 전광판업체
+  angle: 실무확인
+  intent: informational
+  pain: 전광판 SMPS 출력 용량과 입력 전원, 발주할 때 어떻게 구분하나요?
+  keywords:
+  - 12V SMPS
+  - SMPS 입력 전류
+  - 전광판 분전반
+  status: pending
+- slug: factory-distribution-control-specs
+  title: 공장용 분전반과 제어반, 제작 사양은 어떻게 나눠 전달하나요?
+  segment: 공장발주자
+  angle: 실무확인
+  intent: informational
+  pain: 공장용 분전반과 제어반, 제작 사양은 어떻게 나눠 전달하나요?
+  keywords:
+  - 공장 분전반
+  - 제어반 제작
+  - 동력 분전반
+  status: pending
+- slug: amr-charger-main-branch-order
+  title: AMR 충전기 전원용 분전반, 메인반과 분기반 발주 정보를 어떻게 정리하나요?
+  segment: 공장발주자
+  angle: 실무확인
+  intent: informational
+  pain: AMR 충전기 전원용 분전반, 메인반과 분기반 발주 정보를 어떻게 정리하나요?
+  keywords:
+  - AMR 충전기 분전반
+  - 충전기 전원
+  - 분기 분전반
+  status: pending
+- slug: panel-door-exterior-check
+  title: 분전반 문을 열기 전에 보는 외함·주변 물기·접근 공간
+  segment: 시설관리자
+  angle: 실무확인
+  intent: informational
+  pain: 분전반 문을 열기 전에 보는 외함·주변 물기·접근 공간
+  keywords:
+  - 분전반 안전점검
+  - 분전반 외함
+  - 분전반 작업공간
+  status: pending
+- slug: voltage-drop-route-information
+  title: 전선 길이가 길면 왜 굵기 검토가 달라지나요? 전압강하와 배선 거리
+  segment: 전기공사업체
+  angle: 실무확인
+  intent: informational
+  pain: 전선 길이가 길면 왜 굵기 검토가 달라지나요? 전압강하와 배선 거리
+  keywords:
+  - 4sq 전압강하 거리
+  - 전압강하 공식
+  - 전선 길이
+  status: pending
+- slug: factory-line-expansion-panel-order
+  title: 공장 생산라인을 늘릴 때 분전반 제작 업체에 보낼 자료
+  segment: 공장발주자
+  angle: 실무확인
+  intent: informational
+  pain: 공장 생산라인을 늘릴 때 분전반 제작 업체에 보낼 자료
+  keywords:
+  - 공장 증설 분전반
+  - 분전반 증설
+  - 예비 회로
+  status: pending
+- slug: damaged-terminal-panel-consultation
+  title: 분전반 타는 냄새·변색을 발견했다면 전문 점검과 제작 상담에 무엇을 전달하나요?
+  segment: 시설관리자
+  angle: 실무확인
+  intent: informational
+  pain: 분전반 타는 냄새·변색을 발견했다면 전문 점검과 제작 상담에 무엇을 전달하나요?
+  keywords:
+  - 분전반 타는 냄새
+  - 부스바 변색
+  - 단자대 열화
+  status: pending
+- slug: bakery-cafe-equipment-circuit-order
+  title: 베이커리·카페 분전반, 오븐·냉장고·커피머신 목록을 어떻게 정리하나요?
+  segment: 매장발주자
+  angle: 실무확인
+  intent: informational
+  pain: 베이커리·카페 분전반, 오븐·냉장고·커피머신 목록을 어떻게 정리하나요?
+  keywords:
+  - 베이커리 분전반
+  - 카페 분전반
+  - 오븐 전원
+  status: pending
+- slug: sus-empty-enclosure-complete-panel
+  title: SUS함만 주문할 때와 스테인리스 분전반을 주문할 때 필요한 정보
+  segment: 기관발주자
+  angle: 실무확인
+  intent: informational
+  pain: SUS함만 주문할 때와 스테인리스 분전반을 주문할 때 필요한 정보
+  keywords:
+  - SUS함
+  - 스테인리스함
+  - 스텐 분전함 제작
+  status: pending
+- slug: pump-motor-contactor-protection-role
+  title: 펌프 제어반의 차단기·전자접촉기·과부하 보호기기는 어떤 역할을 하나요?
+  segment: 시설관리자
+  angle: 실무확인
+  intent: informational
+  pain: 펌프 제어반의 차단기·전자접촉기·과부하 보호기기는 어떤 역할을 하나요?
+  keywords:
+  - 배수펌프 분전반
+  - 펌프 차단기
+  - 전자접촉기
+  status: pending
+- slug: panel-spare-circuits-space-order
+  title: 분전반 예비 회로와 빈 공간, 추가 장비를 위해 무엇을 남겨야 하나요?
+  segment: 제작발주자
+  angle: 실무확인
+  intent: informational
+  pain: 분전반 예비 회로와 빈 공간, 추가 장비를 위해 무엇을 남겨야 하나요?
+  keywords:
+  - 분전반 예비 회로
+  - 분전반 내부 공간
+  - 분전반 증설
+  status: pending
+- slug: construction-panel-water-damage-order
+  title: 건설현장 가설분전반, 물기·외함 손상과 설치 조건을 어떻게 전달하나요?
+  segment: 건설회사
+  angle: 실무확인
+  intent: informational
+  pain: 건설현장 가설분전반, 물기·외함 손상과 설치 조건을 어떻게 전달하나요?
+  keywords:
+  - 가설분전반 안전점검
+  - 건설현장 분전반
+  - 옥외 분전함
+  status: pending
 - slug: rainy-season-underground-pump
   title: 장마철 지하 침수 대비 — 집수정 배수펌프 분전반 노후 교체 체크리스트
   segment: 건설회사
