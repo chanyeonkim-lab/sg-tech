@@ -22,6 +22,7 @@ SAMPLES = {
             "https://www.electrical-installation.org/enwiki/Fundamental_characteristics_of_a_circuit-breaker",
             "https://www.electrical-installation.org/enwiki/Other_characteristics_of_a_circuit-breaker",
             "https://www.se.com/ca/en/faqs/FA173244/",
+            "https://www.se.com/us/en/faqs/FA115818/",
         },
     },
     "2026-08-31-ip-rating-outdoor-panel": {

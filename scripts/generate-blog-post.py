@@ -130,7 +130,9 @@ def brief_ready(brief: dict | None) -> bool:
 def next_pending(queue: dict, briefs: dict) -> tuple[int | None, dict | None]:
     """Return (idx, topic) for the next pending item, or (None, None)."""
     for i, t in enumerate(queue["topics"]):
-        if t.get("status", "pending") == "pending" and brief_ready(briefs.get(t["slug"])):
+        if (t.get("status", "pending") == "pending"
+                and brief_ready(briefs.get(t["slug"]))
+                and not list(CONTENT_DIR.glob(f"????-??-??-{t['slug']}.mdx"))):
             return i, t
     return None, None
 
@@ -510,7 +512,7 @@ def main() -> None:
     idx, topic = next_pending(queue, briefs)
 
     if topic is None:
-        print("검토된 주제 소진. 새 주제와 근거를 준비한 뒤 발행합니다.", flush=True)
+        print("::warning::발행 가능한 새 주제가 없습니다. 큐와 검토된 근거를 확인하세요.", flush=True)
         return
 
     date_str = local_today().isoformat()
