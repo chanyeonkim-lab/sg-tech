@@ -82,7 +82,7 @@ export default function BlogPostPage({ params }: Params) {
             tags: post.tags,
             wordCount: post.metadata.wordCount,
             readingTimeMinutes: post.metadata.readingTime,
-            articleSection: isCase ? "공공기관 납품 사례" : post.tags[0],
+            articleSection: isCase ? "납품 사례" : post.tags[0],
             permalink: post.permalink,
             isCaseStudy: isCase,
           }),

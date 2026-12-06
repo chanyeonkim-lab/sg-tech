@@ -11,7 +11,7 @@ import { siteConfig } from "@/lib/site";
 export const metadata: Metadata = {
   title: "납품 사례",
   description:
-    "대학교, 공공기관, 오피스텔, 건설 현장에 납품한 SG기전 분전반 실제 사례를 정리했습니다.",
+    "LED 전광판 SMPS 분전반, 백화점·팝업스토어, 대학교, 공공기관, 오피스텔 등 SG기전의 실제 맞춤 분전반 제작·납품 사례입니다.",
   alternates: { canonical: "/portfolio" },
   openGraph: {
     title: "납품 사례 | SG기전",
@@ -31,6 +31,15 @@ type Case = {
 };
 
 const cases: Case[] = [
+  {
+    title: "LED 전광판 SMPS 분전반: 롯데프리미엄아울렛 크리스마스 행사·팝업스토어",
+    sector: "LED 전광판 · SMPS 전원공급장치 · 대형 분전반",
+    image: "/images/case-led-smps-panel-interior.webp",
+    summary:
+      "800×1600×250mm 대형 철제 SMPS 분전반 1면과 300×340×80mm 소형 SMPS함 3개를 제작·납품했습니다. 12V 16대와 24V 6대, 총 22대(정격 출력 합계 5.25kW)를 구성하고 LS ELECTRIC 차단기, 환기 팬, 소화장치를 적용했습니다. 대형 분전반은 3일 만에 제작·납품했습니다.",
+    highlights: ["LED 전광판 전원 분전함", "SMPS 22대 · 5.25kW", "12V·24V SMPS", "3일 제작 납품 사례"],
+    href: "/portfolio/2026-12-06-led-signboard-smps-panel",
+  },
   {
     title: "잠실 롯데백화점 밀도(meal°) 베이커리 분전반",
     sector: "백화점 입점 매장 · 대형 분전반 · 아크릴 차폐판",
@@ -140,7 +149,7 @@ export default function PortfolioPage() {
                   src={c.image}
                   alt={c.title}
                   fill
-                  className={c.image.includes("songdo-pump-panel") ? "object-contain" : "object-cover"}
+                  className={(c.image.includes("songdo-pump-panel") || c.image.includes("case-led-smps-panel")) ? "object-contain" : "object-cover"}
                   sizes="(max-width: 768px) 100vw, 50vw"
                 /> : (
                   <div className="h-full flex flex-col items-center justify-center px-8 text-center bg-sg-charcoal text-white">
