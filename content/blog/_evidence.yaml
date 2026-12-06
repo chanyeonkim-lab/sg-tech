@@ -253,3 +253,26 @@ briefs:
       - title: 송도 배수펌프 제어반 구성과 승인도서 12종 준비
         url: https://www.sg-powertech.com/blog/2026-10-08-songdo-pump-panel-technical
         scope: 사용자가 직접 제공한 승인도서 준비 목록과 제작 범위
+  popup-store-power-checklist:
+    status: reviewed
+    reviewed_on: 2026-12-06
+    review_by: 2027-03-06
+    question: 행사·팝업스토어 분전반 제작 전에 어떤 장비·전원·설치 정보를 보내야 하나요?
+    facts:
+      - 장비의 정격 합계와 실제 공급 요구는 구분하며 모델별 입력 사양과 운전 조건을 검토한다.
+      - 전선 선정에는 절연 종류, 포설 방식과 주위온도 등 설치 조건이 관련된다.
+      - 에스지기전은 맞춤 사이즈 함체와 전기 부품·배선을 포함한 분전반을 제작한다. 사용자가 확인한 사업 범위다.
+      - 사용자는 가설분전반과 LED 전광판용 SMPS함·분전반을 실제 납품한 사실을 확인했다.
+    business_bridge: 장비 명판·수량, 동시 사용과 공급 전원, 설치 구간과 함체 공간을 전달하면 회로·내부 배치·공급 범위를 검토하기 쉽다.
+    cta_headline: 장비·운영 구간에 맞는 행사 분전반 제작 상담
+    restrictions:
+      - 장비 합계만으로 차단기·전선 규격을 확정하지 않는다. 임의 여유율·감도·설계 수치를 만들지 않는다.
+      - 설치 전원 확인과 현장 연결 담당자를 발주 과정에서 정리한다. 현장 전기공사 서비스를 약속하지 않는다.
+      - 별도 작성된 SMPS 사례의 세부 사양을 복사하지 않는다. 원본 전표·가격·담당자 정보를 공개하지 않는다.
+    sources:
+      - title: "Schneider Electric: Installed power (kW)"
+        url: https://www.electrical-installation.org/enwiki/Installed_power_%28kW%29
+        scope: 장비 정격 합계와 실제 전원 공급 요구 구분
+      - title: "Schneider Electric: General method for cable sizing"
+        url: https://www.electrical-installation.org/enwiki/General_method_for_cable_sizing
+        scope: 케이블 종류와 설치 조건에 맞는 전선 선정 원리

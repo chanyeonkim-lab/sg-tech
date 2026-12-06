@@ -305,15 +305,17 @@ topics:
   - 장마철 침수
   status: pending
 - slug: popup-store-power-checklist
-  title: 팝업스토어 · 축제 · 야외행사 · 전기 담당자 없이도 사고 없이 운영하는 법
+  title: 행사·팝업스토어 분전반, 제작 전에 어떤 전원 정보를 보내야 하나요?
   segment: 행사운영사
-  angle: 편의성
+  angle: 발주가이드
+  intent: informational
   pain: 전기 전문 담당자 부재 · 냉난방 · 조명 · POS 동시 사용
   keywords:
   - 팝업스토어 전기
   - 행사 가설분전반
   - 야외행사 전력
-  status: pending
+  status: done
+  published_slug: 2026-12-06-popup-store-power-checklist
 - slug: outdoor-event-safety
   title: 관람객이 접근하는 야외행사 분전반 · 감전 예방 안전 설계
   segment: 행사운영사
