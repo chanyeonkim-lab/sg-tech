@@ -1,5 +1,5 @@
 version: 1
-next_index: 25
+next_index: 26
 last_curated_index: 24
 topics:
 - slug: breaker-rating-cable-order
@@ -304,7 +304,8 @@ topics:
   - 12V SMPS
   - SMPS 입력 전류
   - 전광판 분전반
-  status: pending
+  status: done
+  published_slug: 2026-12-08-smps-input-output-order
 - slug: factory-distribution-control-specs
   title: 공장용 분전반과 제어반, 제작 사양은 어떻게 나눠 전달하나요?
   segment: 공장발주자
