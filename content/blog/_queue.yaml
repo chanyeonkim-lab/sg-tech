@@ -1,5 +1,5 @@
 version: 1
-next_index: 26
+next_index: 27
 last_curated_index: 24
 topics:
 - slug: breaker-rating-cable-order
@@ -316,7 +316,8 @@ topics:
   - 공장 분전반
   - 제어반 제작
   - 동력 분전반
-  status: pending
+  status: done
+  published_slug: 2026-12-11-factory-distribution-control-specs
 - slug: amr-charger-main-branch-order
   title: AMR 충전기 전원용 분전반, 메인반과 분기반 발주 정보를 어떻게 정리하나요?
   segment: 공장발주자
