@@ -1,5 +1,5 @@
 version: 1
-next_index: 27
+next_index: 28
 last_curated_index: 24
 topics:
 - slug: breaker-rating-cable-order
@@ -328,7 +328,8 @@ topics:
   - AMR 충전기 분전반
   - 충전기 전원
   - 분기 분전반
-  status: pending
+  status: done
+  published_slug: 2026-12-16-amr-charger-main-branch-order
 - slug: panel-door-exterior-check
   title: 분전반 문을 열기 전에 보는 외함·주변 물기·접근 공간
   segment: 시설관리자
