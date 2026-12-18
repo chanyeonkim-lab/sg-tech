@@ -1,5 +1,5 @@
 version: 1
-next_index: 28
+next_index: 29
 last_curated_index: 24
 topics:
 - slug: breaker-rating-cable-order
@@ -340,7 +340,8 @@ topics:
   - 분전반 안전점검
   - 분전반 외함
   - 분전반 작업공간
-  status: pending
+  status: done
+  published_slug: 2026-12-18-panel-door-exterior-check
 - slug: voltage-drop-route-information
   title: 전선 길이가 길면 왜 굵기 검토가 달라지나요? 전압강하와 배선 거리
   segment: 전기공사업체
