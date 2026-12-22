@@ -1,5 +1,5 @@
 version: 1
-next_index: 29
+next_index: 30
 last_curated_index: 24
 topics:
 - slug: breaker-rating-cable-order
@@ -352,7 +352,8 @@ topics:
   - 4sq 전압강하 거리
   - 전압강하 공식
   - 전선 길이
-  status: pending
+  status: done
+  published_slug: 2026-12-22-voltage-drop-route-information
 - slug: factory-line-expansion-panel-order
   title: 공장 생산라인을 늘릴 때 분전반 제작 업체에 보낼 자료
   segment: 공장발주자
