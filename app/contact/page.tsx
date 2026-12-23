@@ -3,6 +3,8 @@ import { PageHero } from "@/components/PageHero";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { contactPageSchema } from "@/components/seo/schemas";
 import { siteConfig } from "@/lib/site";
+import { Icon } from "@/components/ui/Icon";
+
 
 export const metadata: Metadata = {
   title: "문의",
@@ -25,21 +27,24 @@ const channels = [
     value: displayPhone,
     href: `tel:${displayPhone.replace(/-/g, "")}`,
     note: "평일 09:00–18:00 · 견적 문의는 즉시 답변",
-    accent: "bg-sg-yellow text-sg-charcoal",
+    icon: "phone",
+    accent: "bg-eb-50 text-white",
   },
   {
     label: "이메일",
     value: siteConfig.email,
     href: `mailto:${siteConfig.email}`,
     note: "도면·사양서 첨부 가능 · 24시간 내 회신",
-    accent: "bg-sg-charcoal text-sg-yellow",
+    icon: "mail",
+    accent: "bg-eb-15 text-white",
   },
   {
     label: "스마트스토어",
     value: "smartstore.naver.com/sg-powertech",
     href: siteConfig.smartStore,
     note: "표준 사양 즉시 구매",
-    accent: "bg-white text-sg-charcoal border-2 border-sg-charcoal",
+    icon: "cart",
+    accent: "bg-eb-95 text-eb-50",
     external: true,
   },
 ];
@@ -49,8 +54,9 @@ export default function ContactPage() {
     <div>
       <JsonLd data={contactPageSchema()} />
       <PageHero
-        title="맞춤 견적, 언제든 문의주세요"
-        subtitle="도면이 없어도 사이즈·회로 수·설치 환경만 알려주시면 견적이 가능합니다."
+        kicker="Contact"
+        title="분전반 제작, 편하게 상담하세요"
+        subtitle="용도와 설치 장소를 알려주시면 맞는 사양을 함께 정리해드립니다. 급하게 필요하시면 전화주세요. 서울 시내는 당일 배송이 가능합니다."
         breadcrumb={[
           { name: "홈", url: "/" },
           { name: "문의", url: "/contact" },
@@ -66,34 +72,36 @@ export default function ContactPage() {
               {...(c.external
                 ? { target: "_blank", rel: "noopener noreferrer" }
                 : {})}
-              className="group flex flex-col md:flex-row md:items-center gap-4 p-6 rounded-2xl bg-white shadow hover:shadow-lg transition"
+              className="group flex flex-col md:flex-row md:items-center gap-5 p-6 md:p-7 rounded-[20px] bg-white border-[1.5px] border-cb-90 hover:border-eb-50 hover:shadow-container transition"
             >
               <div
-                className={`inline-flex items-center justify-center w-24 h-16 rounded-lg font-bold ${c.accent}`}
+                className={`inline-flex items-center justify-center gap-2 w-28 h-16 rounded-2xl font-bold ${c.accent}`}
               >
+                <Icon name={c.icon} className="w-5 h-5" />
                 {c.label}
               </div>
               <div className="flex-1">
-                <p className="text-lg font-bold text-sg-charcoal group-hover:text-sg-yellow-dark transition break-words">
+                <p className="text-xl font-bold text-ink group-hover:text-eb-50 transition break-words">
                   {c.value}
                 </p>
-                <p className="text-sm text-sg-gray mt-1">{c.note}</p>
+                <p className="text-sm text-muted mt-1">{c.note}</p>
               </div>
             </a>
           ))}
         </div>
       </section>
 
-      <section className="bg-sg-cream">
+      <section className="bg-cb-95">
         <div className="max-w-4xl mx-auto px-6 md:px-8 py-12">
-          <h2 className="text-2xl font-bold text-sg-charcoal mb-6">사업 영역</h2>
+          <h2 className="text-2xl md:text-3xl font-black text-ink mb-6">사업 영역</h2>
           <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2">
             {siteConfig.categories.map((c) => (
               <li
                 key={c}
-                className="bg-white rounded-lg px-5 py-4 text-sg-charcoal font-medium"
+                className="flex items-center gap-3 bg-white rounded-2xl px-5 py-4 text-ink font-bold"
               >
-                · {c}
+                <Icon name="panel" className="w-6 h-6 text-eb-50" />
+                {c}
               </li>
             ))}
           </ul>

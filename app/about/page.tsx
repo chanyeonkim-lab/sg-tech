@@ -3,6 +3,8 @@ import { PageHero } from "@/components/PageHero";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { aboutPageSchema, breadcrumbSchema } from "@/components/seo/schemas";
 import { siteConfig } from "@/lib/site";
+import { Icon } from "@/components/ui/Icon";
+import { ConsultCta, SectionHeading } from "@/components/ui/Section";
 
 export const metadata: Metadata = {
   title: "회사소개",
@@ -16,6 +18,9 @@ export const metadata: Metadata = {
     url: `${siteConfig.url}/about`,
   },
 };
+
+const areaIcons = ["screen", "store", "tent", "school", "bldg", "pump", "fire", "box"];
+const highlightIcons = ["badge", "shield", "layers", "doc", "user", "cog"];
 
 const experienceAreas = [
   { title: "대형 LED 전광판", body: "고전력 LED 스크린 전용 분전반·컨트롤 판넬 납품" },
@@ -68,6 +73,7 @@ export default function AboutPage() {
         ]}
       />
       <PageHero
+        kicker="About SG기전"
         title="분전반 전문 제조업체, SG기전(에스지기전)"
         subtitle="철제 분전반, SUS 스테인리스 분전함, 가설 분전반, 컨트롤박스를 자체 공장에서 직접 맞춤 제작합니다."
         breadcrumb={[
@@ -76,81 +82,60 @@ export default function AboutPage() {
         ]}
       />
 
-      <section className="max-w-7xl mx-auto px-6 md:px-8 py-16">
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <section className="max-w-7xl mx-auto px-6 md:px-8 py-20 md:py-24">
+        <SectionHeading kicker="Strengths" title="SG기전이 지키는 제작 기준" />
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-5">
           {highlights.map((h, i) => (
-            <div key={h.title} className="flex gap-6 p-6 bg-sg-cream rounded-lg">
-              <div className="bg-sg-yellow text-sg-charcoal w-14 h-14 rounded-lg flex items-center justify-center text-xl font-bold flex-shrink-0">
-                {String(i + 1).padStart(2, "0")}
-              </div>
+            <div key={h.title} className="flex gap-5 p-7 rounded-[20px] bg-white border-[1.5px] border-cb-90 hover:border-eb-50 hover:shadow-container transition">
+              <span className="inline-flex flex-none w-14 h-14 rounded-2xl bg-eb-95 text-eb-50 items-center justify-center">
+                <Icon name={highlightIcons[i] ?? "check"} className="w-7 h-7" />
+              </span>
               <div>
-                <h3 className="text-xl font-bold text-sg-charcoal mb-2">{h.title}</h3>
-                <p className="text-sg-charcoal">{h.body}</p>
+                <span className="text-xs font-black tracking-[0.12em] text-eb-50">{String(i + 1).padStart(2, "0")}</span>
+                <h3 className="mt-1 text-xl font-bold text-ink mb-2 break-keep">{h.title}</h3>
+                <p className="text-muted leading-relaxed break-keep">{h.body}</p>
               </div>
             </div>
           ))}
         </div>
       </section>
 
-      <section className="bg-white">
-        <div className="max-w-7xl mx-auto px-6 md:px-8 py-16">
-          <div className="mb-10">
-            <p className="inline-block px-3 py-1 bg-sg-yellow text-sg-charcoal text-xs font-bold rounded mb-3">다목적 제작 경험</p>
-            <h2 className="text-3xl font-bold text-sg-charcoal mb-3 break-keep">
-              다양한 산업·환경에서 검증된 납품 경력
-            </h2>
-            <p className="text-sg-charcoal max-w-3xl break-keep">
-              단순 분전반 제작을 넘어, 산업별 특수 요구조건을 반영한 다목적 분전반과 철제/SUS 박스 납품 경험을 축적해 왔습니다.
-            </p>
-          </div>
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-            {experienceAreas.map((a) => (
-              <div key={a.title} className="bg-sg-cream rounded-lg p-5">
-                <p className="font-bold text-sg-charcoal mb-1 break-keep">{a.title}</p>
-                <p className="text-sm text-sg-gray break-keep">{a.body}</p>
+      <section className="bg-cb-95">
+        <div className="max-w-7xl mx-auto px-6 md:px-8 py-20 md:py-24">
+          <SectionHeading
+            kicker="Experience"
+            title="다양한 산업·환경에서 검증된 납품 경력"
+            description="단순 분전반 제작을 넘어, 산업별 특수 요구조건을 반영한 다목적 분전반과 철제/SUS 박스 납품 경험을 축적해 왔습니다."
+          />
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-4">
+            {experienceAreas.map((a, i) => (
+              <div key={a.title} className="bg-white rounded-[20px] p-5 md:p-6 shadow-[0_8px_24px_rgba(6,106,254,0.10)]">
+                <span className="inline-flex w-11 h-11 rounded-xl bg-eb-95 text-eb-50 items-center justify-center mb-4">
+                  <Icon name={areaIcons[i] ?? "panel"} className="w-6 h-6" />
+                </span>
+                <p className="font-bold text-ink mb-1 break-keep">{a.title}</p>
+                <p className="text-sm text-muted break-keep leading-relaxed">{a.body}</p>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="bg-sg-charcoal">
-        <div className="max-w-7xl mx-auto px-6 md:px-8 py-16">
-          <h2 className="text-3xl font-bold text-white mb-6 break-keep">사업 영역</h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
-            {siteConfig.categories.map((c) => (
-              <div key={c} className="bg-white rounded-lg px-6 py-8 text-center">
-                <p className="font-bold text-sg-charcoal break-keep">{c}</p>
+      <section className="max-w-7xl mx-auto px-6 md:px-8 pt-20 md:pt-24">
+        <div className="rounded-[28px] bg-eb-15 px-7 py-10 md:px-14 md:py-14">
+          <SectionHeading kicker="Business" title="사업 영역" light className="!mb-8" />
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+            {siteConfig.categories.map((c, i) => (
+              <div key={c} className="flex items-center gap-3 rounded-2xl bg-white/10 px-5 py-5 text-white font-bold break-keep">
+                <Icon name={["panel", "ruler", "crane", "box"][i] ?? "panel"} className="w-7 h-7 text-cb-68" />
+                {c}
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="bg-sg-yellow">
-        <div className="max-w-3xl mx-auto px-6 md:px-8 py-16 text-center">
-          <h2 className="text-3xl font-bold text-sg-charcoal mb-4">
-            도면 없이도 견적 가능합니다
-          </h2>
-          <p className="text-sg-charcoal mb-8">
-            사이즈, 회로 수, 설치 환경만 알려주시면 24시간 안에 견적을 드립니다.
-          </p>
-          <div className="flex gap-3 justify-center flex-wrap">
-            <a
-              href={`tel:${siteConfig.telephone.replace(/[^\d+]/g, "")}`}
-              className="px-6 py-3 bg-sg-charcoal text-sg-yellow font-bold rounded"
-            >
-              {siteConfig.telephone.replace("+82-", "").replace(/^10/, "010")}
-            </a>
-            <a
-              href={`mailto:${siteConfig.email}`}
-              className="px-6 py-3 bg-white text-sg-charcoal font-bold rounded border border-sg-charcoal"
-            >
-              이메일 보내기
-            </a>
-          </div>
-        </div>
-      </section>
+      <ConsultCta location="about_bottom" />
     </div>
   );
 }

@@ -6,10 +6,10 @@ export function PostCard({ post }: { post: Post }) {
   return (
     <Link
       href={post.permalink}
-      className="group block bg-white rounded-2xl overflow-hidden shadow hover:shadow-lg transition"
+      className="group block bg-white rounded-[20px] overflow-hidden border-[1.5px] border-cb-90 hover:border-eb-50 hover:shadow-container hover:-translate-y-[3px] transition"
     >
       {post.cover && (
-        <div className="relative w-full aspect-[16/9] bg-sg-cream">
+        <div className="relative w-full aspect-[16/9] bg-cb-95">
           <Image
             src={post.cover}
             alt={post.title}
@@ -24,17 +24,17 @@ export function PostCard({ post }: { post: Post }) {
           {post.tags.slice(0, 3).map((tag) => (
             <span
               key={tag}
-              className="text-xs font-medium text-sg-charcoal bg-sg-yellow-pale px-2 py-1 rounded"
+              className="text-xs font-bold text-eb-30 bg-eb-95 px-2.5 py-1 rounded-md"
             >
               #{tag}
             </span>
           ))}
         </div>
-        <h3 className="text-xl font-bold text-sg-charcoal group-hover:text-sg-yellow-dark transition mb-2">
+        <h3 className="text-xl font-black text-ink group-hover:text-eb-50 transition mb-2 break-keep">
           {post.title}
         </h3>
-        <p className="text-sm text-sg-gray line-clamp-2">{post.description}</p>
-        <div className="mt-4 flex items-center gap-3 text-xs text-sg-gray">
+        <p className="text-sm text-muted line-clamp-2">{post.description}</p>
+        <div className="mt-4 flex items-center gap-3 text-xs text-muted">
           <time dateTime={post.date}>
             {new Date(post.date).toLocaleDateString("ko-KR", {
               year: "numeric",

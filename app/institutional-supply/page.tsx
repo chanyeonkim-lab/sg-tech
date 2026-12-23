@@ -4,6 +4,9 @@ import { PageHero } from "@/components/PageHero";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { serviceSchema } from "@/components/seo/schemas";
 import { siteConfig } from "@/lib/site";
+import { ConsultCta } from "@/components/ui/Section";
+import { Icon } from "@/components/ui/Icon";
+
 
 export const metadata: Metadata = {
   title: "기관·기업 맞춤 분전반 납품 서비스",
@@ -121,6 +124,7 @@ export default function InstitutionalSupplyPage() {
     <div>
       <JsonLd data={serviceSchema()} />
       <PageHero
+        kicker="Institutional supply"
         title="기관·기업 맞춤 분전반 납품 서비스"
         subtitle="학교·대기업·관공서·지식산업센터 전기설비팀 및 영선팀 담당자 전용. 비교 견적서·제품 사양서·설계 도면 지원부터 대량 발주 · 정기 납품까지."
         breadcrumb={[
@@ -135,38 +139,38 @@ export default function InstitutionalSupplyPage() {
       >
         <h2
           id="supply-case-summary"
-          className="text-2xl md:text-3xl font-bold text-sg-charcoal mb-4"
+          className="text-3xl md:text-[40px] font-black tracking-[-0.02em] break-keep text-ink mb-4"
         >
           공공기관·기업 납품 사례
         </h2>
-        <p className="text-sg-charcoal mb-8">
+        <p className="text-ink mb-8">
           에스지기전은 공공기관·대학교·기업 현장의 목적과 요구 사양에 맞춰
           분전반과 제어함체를 제작합니다.
         </p>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           {supplyCaseGroups.map((group) => (
             <div key={group.category}>
-              <h3 className="text-lg font-bold text-sg-charcoal mb-4">
+              <h3 className="text-lg font-bold text-ink mb-4">
                 {group.category}
               </h3>
               <div className="space-y-4">
                 {group.cases.map((item) => (
                   <article
                     key={item.href}
-                    className="p-6 bg-sg-cream rounded-xl border-l-4 border-sg-yellow"
+                    className="p-7 bg-white rounded-[20px] border-[1.5px] border-cb-90 hover:border-eb-50 hover:shadow-container transition"
                   >
-                    <h4 className="font-bold text-sg-charcoal mb-3">
+                    <h4 className="font-bold text-ink mb-3">
                       <Link href={item.href} className="hover:underline">
                         {item.title}
                       </Link>
                     </h4>
-                    <p className="text-sm text-sg-charcoal leading-relaxed mb-4">
+                    <p className="text-sm text-ink leading-relaxed mb-4">
                       {item.summary}
                     </p>
                     <Link
                       href={item.href}
                       aria-label={`${item.title} 자세히 보기`}
-                      className="text-sm font-medium text-sg-yellow-dark hover:underline"
+                      className="text-sm font-medium text-eb-50 hover:underline"
                     >
                       사례 자세히 보기 →
                     </Link>
@@ -179,34 +183,34 @@ export default function InstitutionalSupplyPage() {
       </section>
 
       <section className="max-w-7xl mx-auto px-6 md:px-8 py-16">
-        <h2 className="text-2xl md:text-3xl font-bold text-sg-charcoal mb-8">
+        <h2 className="text-3xl md:text-[40px] font-black tracking-[-0.02em] break-keep text-ink mb-8">
           담당자가 필요한 서류, 모두 지원합니다
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
           {supportedDocs.map((d) => (
-            <div key={d.label} className="p-6 bg-sg-cream rounded-xl border-l-4 border-sg-yellow">
-              <p className="font-bold text-sg-charcoal mb-2">{d.label}</p>
-              <p className="text-sm text-sg-charcoal">{d.desc}</p>
+            <div key={d.label} className="p-7 bg-white rounded-[20px] border-[1.5px] border-cb-90 hover:border-eb-50 hover:shadow-container transition">
+              <p className="font-bold text-ink mb-2">{d.label}</p>
+              <p className="text-sm text-ink">{d.desc}</p>
             </div>
           ))}
         </div>
       </section>
 
-      <section className="bg-sg-charcoal">
-        <div className="max-w-7xl mx-auto px-6 md:px-8 py-16">
-          <h2 className="text-2xl md:text-3xl font-bold text-white mb-10">
+      <section className="max-w-7xl mx-auto px-6 md:px-8">
+        <div className="rounded-[28px] bg-eb-15 px-7 py-10 md:px-14 md:py-14">
+          <h2 className="text-3xl md:text-[40px] font-black tracking-[-0.02em] break-keep text-white mb-10">
             납품 프로세스
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {processSteps.map((p) => (
-              <div key={p.step} className="bg-white rounded-2xl p-6">
-                <div className="text-sg-yellow-dark font-black text-sm tracking-wider mb-2">
+              <div key={p.step} className="bg-white/10 rounded-2xl p-6 text-white">
+                <div className="text-cb-68 font-black text-sm tracking-wider mb-2">
                   {p.step}
                 </div>
-                <h3 className="text-xl font-bold text-sg-charcoal mb-3">
+                <h3 className="text-xl font-bold text-white mb-3">
                   {p.title}
                 </h3>
-                <p className="text-sm text-sg-charcoal">{p.desc}</p>
+                <p className="text-sm text-cb-90 leading-relaxed">{p.desc}</p>
               </div>
             ))}
           </div>
@@ -214,32 +218,32 @@ export default function InstitutionalSupplyPage() {
       </section>
 
       <section className="max-w-7xl mx-auto px-6 md:px-8 py-16">
-        <h2 className="text-2xl md:text-3xl font-bold text-sg-charcoal mb-8">
+        <h2 className="text-3xl md:text-[40px] font-black tracking-[-0.02em] break-keep text-ink mb-8">
           왜 SG기전인가요?
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {trustPoints.map((t) => (
-            <div key={t.title} className="flex gap-6 p-6 bg-sg-cream rounded-lg">
-              <div className="flex-shrink-0 w-12 h-12 bg-sg-yellow rounded-lg flex items-center justify-center text-sg-charcoal font-black">
-                ✓
-              </div>
+            <div key={t.title} className="flex gap-5 p-7 bg-white rounded-[20px] border-[1.5px] border-cb-90">
+              <span className="flex-shrink-0 w-12 h-12 bg-eb-95 text-eb-50 rounded-xl flex items-center justify-center">
+                <Icon name="shield" className="w-6 h-6" />
+              </span>
               <div>
-                <h3 className="text-lg font-bold text-sg-charcoal mb-2">
+                <h3 className="text-lg font-bold text-ink mb-2">
                   {t.title}
                 </h3>
-                <p className="text-sg-charcoal text-sm">{t.desc}</p>
+                <p className="text-ink text-sm">{t.desc}</p>
               </div>
             </div>
           ))}
         </div>
       </section>
 
-      <section className="bg-sg-cream">
+      <section className="bg-cb-95">
         <div className="max-w-4xl mx-auto px-6 md:px-8 py-16">
-          <h2 className="text-2xl md:text-3xl font-bold text-sg-charcoal mb-4">
+          <h2 className="text-3xl md:text-[40px] font-black tracking-[-0.02em] break-keep text-ink mb-4">
             기관 및 기업 납품 사례
           </h2>
-          <p className="text-sg-charcoal mb-6">
+          <p className="text-ink mb-6">
             현장 목적과 요구 사양을 반영한 분전반·제어함체 제작 사례를 소개합니다.
           </p>
           <ul className="space-y-3">
@@ -247,7 +251,7 @@ export default function InstitutionalSupplyPage() {
               <li key={item.href}>
                 <Link
                   href={item.href}
-                  className="text-sg-yellow-dark hover:underline font-medium"
+                  className="text-eb-50 hover:underline font-medium"
                 >
                   → {item.title}
                 </Link>
@@ -256,7 +260,7 @@ export default function InstitutionalSupplyPage() {
             <li>
               <Link
                 href="/portfolio"
-                className="text-sg-yellow-dark hover:underline font-medium"
+                className="text-eb-50 hover:underline font-medium"
               >
                 → 실제 납품 사례
               </Link>
@@ -265,38 +269,11 @@ export default function InstitutionalSupplyPage() {
         </div>
       </section>
 
-      <section className="bg-sg-yellow">
-        <div className="max-w-4xl mx-auto px-6 md:px-8 py-16 text-center">
-          <h2 className="text-3xl font-bold text-sg-charcoal mb-4">
-            기관 견적 · 도면 상담
-          </h2>
-          <p className="text-sg-charcoal mb-8 text-lg">
-            대량 발주 · 정기 납품 · 비규격 맞춤 제작 모두 대응합니다.
-            도면·시방서·예산안 검토 필요한 경우 24시간 안에 회신드립니다.
-          </p>
-          <div className="flex gap-3 justify-center flex-wrap">
-            <a
-              href="tel:01044374540"
-              className="px-8 py-4 bg-sg-charcoal text-sg-yellow font-bold rounded text-lg"
-            >
-              전화 010-4437-4540
-            </a>
-            <a
-              href={`mailto:${siteConfig.email}`}
-              aria-label={`이메일 문의 ${siteConfig.email}`}
-              className="inline-flex flex-col items-center justify-center gap-1 px-6 md:px-8 py-4 bg-white text-sg-charcoal rounded border-2 border-sg-charcoal max-w-full"
-            >
-              <span className="text-lg font-bold">이메일 문의</span>
-              <span className="inline-flex items-baseline justify-center gap-2 flex-wrap">
-                <span className="text-xs font-medium">EMAIL</span>
-                <span className="text-sm md:text-base font-medium break-all">
-                  {siteConfig.email}
-                </span>
-              </span>
-            </a>
-          </div>
-        </div>
-      </section>
+      <ConsultCta
+        location="institutional_bottom"
+        title="기관 견적 · 도면 상담"
+        description="대량 발주, 정기 납품, 비규격 맞춤 제작 모두 대응합니다. 도면, 시방서, 예산안 검토가 필요하시면 알려주세요."
+      />
     </div>
   );
 }

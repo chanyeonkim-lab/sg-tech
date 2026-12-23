@@ -14,6 +14,7 @@ import {
   howToSchema,
 } from "@/components/seo/schemas";
 import { siteConfig } from "@/lib/site";
+import { ConsultCtaInline } from "@/components/ui/ConsultCtaInline";
 
 function absoluteImage(path?: string): string {
   const src = path ?? siteConfig.defaultOgImage;
@@ -117,17 +118,17 @@ export default function BlogPostPage({ params }: Params) {
           {post.tags.map((tag) => (
             <span
               key={tag}
-              className="text-xs font-medium text-sg-charcoal bg-sg-yellow-pale px-2 py-1 rounded"
+              className="text-xs font-bold text-eb-30 bg-eb-95 px-2.5 py-1 rounded-md"
             >
               #{tag}
             </span>
           ))}
         </div>
-        <h1 className="text-3xl md:text-5xl font-bold text-sg-charcoal leading-tight mb-4">
+        <h1 className="text-3xl md:text-[46px] font-black text-ink leading-[1.2] tracking-[-0.02em] mb-5 break-keep">
           {post.title}
         </h1>
-        <p className="text-lg text-sg-gray">{post.description}</p>
-        <div className="mt-6 flex items-center gap-3 text-sm text-sg-gray">
+        <p className="text-lg text-muted leading-relaxed break-keep">{post.description}</p>
+        <div className="mt-6 flex items-center gap-3 text-sm text-muted">
           <time dateTime={post.date}>
             {new Date(post.date).toLocaleDateString("ko-KR", {
               year: "numeric",
@@ -148,7 +149,7 @@ export default function BlogPostPage({ params }: Params) {
             priority
             aspectClassName="aspect-[4/3] md:aspect-[16/10]"
           />
-          <p className="mt-2 text-xs text-sg-gray text-center">이미지를 클릭하면 크게 볼 수 있습니다.</p>
+          <p className="mt-2 text-xs text-muted text-center">이미지를 클릭하면 크게 볼 수 있습니다.</p>
         </div>
       )}
 
@@ -156,6 +157,8 @@ export default function BlogPostPage({ params }: Params) {
         <AuthorByline reviewedDate={post.updated ?? post.date} />
         <MdxRenderer code={post.body} />
       </div>
+
+      <ConsultCtaInline />
 
       <RelatedPosts posts={getRelatedPosts(post, 3)} />
     </article>

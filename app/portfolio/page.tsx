@@ -7,6 +7,8 @@ import {
   collectionPageSchema,
 } from "@/components/seo/schemas";
 import { siteConfig } from "@/lib/site";
+import { ConsultCta } from "@/components/ui/Section";
+
 
 export const metadata: Metadata = {
   title: "납품 사례",
@@ -129,7 +131,8 @@ export default function PortfolioPage() {
         ]}
       />
       <PageHero
-        title="실제 납품 사례"
+        kicker="Cases"
+        title="다양한 현장의 납품 사례"
         subtitle="다양한 환경·규격·요구조건에 대응한 대표 제작·납품 사례를 정리했습니다. 유사 사양의 자료는 공개 가능 범위를 확인한 뒤 개별 상담에서 안내해드립니다."
         breadcrumb={[
           { name: "홈", url: "/" },
@@ -142,9 +145,9 @@ export default function PortfolioPage() {
           {cases.map((c) => (
             <article
               key={c.title}
-              className="bg-white rounded-2xl overflow-hidden shadow"
+              className="bg-white rounded-[20px] overflow-hidden border-[1.5px] border-cb-90 hover:border-eb-50 hover:shadow-container transition"
             >
-              <div className="relative w-full aspect-[16/10] bg-sg-cream">
+              <div className="relative w-full aspect-[16/10] bg-cb-95">
                 {c.image ? <Image
                   src={c.image}
                   alt={c.title}
@@ -152,27 +155,27 @@ export default function PortfolioPage() {
                   className={(c.image.includes("songdo-pump-panel") || c.image.includes("case-led-smps-panel")) ? "object-contain" : "object-cover"}
                   sizes="(max-width: 768px) 100vw, 50vw"
                 /> : (
-                  <div className="h-full flex flex-col items-center justify-center px-8 text-center bg-sg-charcoal text-white">
-                    <p className="text-sm text-sg-yellow mb-3">서울교통공사 관제센터</p>
-                    <p className="text-2xl md:text-3xl font-bold mb-4">CCTV 제어함체</p>
+                  <div className="h-full flex flex-col items-center justify-center px-8 text-center bg-gradient-to-br from-eb-20 to-eb-50 text-white">
+                    <p className="text-sm text-cb-80 mb-3">서울교통공사 관제센터</p>
+                    <p className="text-3xl md:text-[40px] font-black tracking-[-0.02em] break-keep mb-4">CCTV 제어함체</p>
                     <p className="text-base">TS 600 × 800 × 150 mm · 10대</p>
-                    <p className="text-sm text-sg-yellow mt-3">전면 루버 · 측면 타공 · 명판</p>
+                    <p className="text-sm text-cb-80 mt-3">전면 루버 · 측면 타공 · 명판</p>
                   </div>
                 )}
               </div>
               <div className="p-6">
-                <p className="text-xs text-sg-gray font-medium mb-2">
+                <p className="text-xs text-eb-50 font-bold mb-2">
                   {c.sector}
                 </p>
-                <h2 className="text-xl font-bold text-sg-charcoal mb-3">
+                <h2 className="text-xl font-black text-ink mb-3 break-keep">
                   {c.title}
                 </h2>
-                <p className="text-sg-charcoal mb-4">{c.summary}</p>
+                <p className="text-ink mb-4">{c.summary}</p>
                 <div className="flex flex-wrap gap-2 mb-4">
                   {c.highlights.map((h) => (
                     <span
                       key={h}
-                      className="text-xs font-medium text-sg-charcoal bg-sg-yellow-pale px-2 py-1 rounded"
+                      className="text-xs font-medium text-ink bg-eb-95 text-eb-30 px-2.5 py-1 rounded-md"
                     >
                       {h}
                     </span>
@@ -181,9 +184,9 @@ export default function PortfolioPage() {
                 {c.href && (
                   <a
                     href={c.href}
-                    className="inline-flex items-center gap-1 text-sm font-bold text-sg-charcoal border-b-2 border-sg-yellow hover:text-sg-yellow-dark transition"
+                    className="inline-flex items-center gap-1 text-sm font-bold text-eb-50 hover:underline"
                   >
-                    상세 사례 자세히 보기 →
+                    상세 사례 보기 →
                   </a>
                 )}
               </div>
@@ -192,32 +195,11 @@ export default function PortfolioPage() {
         </div>
       </section>
 
-      <section className="bg-sg-cream">
-        <div className="max-w-3xl mx-auto px-6 md:px-8 py-16 text-center">
-          <h2 className="text-2xl font-bold text-sg-charcoal mb-4">
-            비슷한 프로젝트를 준비 중이신가요?
-          </h2>
-          <p className="text-sg-charcoal mb-8">
-            사양·환경·수량만 알려주시면 유사 사례 기준 견적을 드립니다.
-          </p>
-          <div className="flex gap-3 justify-center flex-wrap">
-            <a
-              href="/contact"
-              className="px-6 py-3 bg-sg-charcoal text-sg-yellow font-bold rounded"
-            >
-              문의하기
-            </a>
-            <a
-              href={siteConfig.smartStore}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="px-6 py-3 bg-sg-yellow text-sg-charcoal font-bold rounded"
-            >
-              스마트스토어
-            </a>
-          </div>
-        </div>
-      </section>
+      <ConsultCta
+        location="portfolio_bottom"
+        title="비슷한 프로젝트를 준비 중이신가요?"
+        description="용도, 설치 환경, 수량을 알려주시면 유사 사례를 기준으로 사양을 함께 정리해드립니다."
+      />
     </div>
   );
 }

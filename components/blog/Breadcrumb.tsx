@@ -6,7 +6,7 @@ export function Breadcrumb({ items }: { items: BreadcrumbItem[] }) {
   return (
     <>
       <JsonLd data={breadcrumbSchema(items)} />
-      <nav aria-label="Breadcrumb" className="text-sm text-sg-gray">
+      <nav aria-label="Breadcrumb" className="text-sm text-muted">
         <ol className="flex flex-wrap items-center gap-2">
           {items.map((item, index) => (
             <li key={item.url} className="flex items-center gap-2">
@@ -14,14 +14,14 @@ export function Breadcrumb({ items }: { items: BreadcrumbItem[] }) {
                 <>
                   <Link
                     href={item.url}
-                    className="hover:text-sg-charcoal transition"
+                    className="hover:text-eb-50 transition"
                   >
                     {item.name}
                   </Link>
-                  <span aria-hidden className="text-sg-pale-gray">/</span>
+                  <span aria-hidden className="text-cb-80">/</span>
                 </>
               ) : (
-                <span aria-current="page" className="text-sg-charcoal font-medium">
+                <span aria-current="page" className="text-ink font-bold">
                   {item.name}
                 </span>
               )}

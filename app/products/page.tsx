@@ -8,6 +8,9 @@ import {
   productItemListSchema,
 } from "@/components/seo/schemas";
 import { siteConfig } from "@/lib/site";
+import { ConsultCta } from "@/components/ui/Section";
+import { Icon } from "@/components/ui/Icon";
+
 
 export const metadata: Metadata = {
   title: "제품",
@@ -98,6 +101,7 @@ export default function ProductsPage() {
         ]}
       />
       <PageHero
+        kicker="Products"
         title="맞춤 제작 분전반 · 표준 분전함 · 컨트롤박스"
         subtitle="현장 사양에 맞춰 사이즈와 회로 구성을 조정합니다. 표준 사양은 네이버 스마트스토어에서 즉시 구매 가능합니다."
         breadcrumb={[
@@ -112,9 +116,9 @@ export default function ProductsPage() {
             <article
               key={p.slug}
               id={p.slug}
-              className="bg-white rounded-2xl overflow-hidden shadow scroll-mt-24"
+              className="bg-white rounded-[20px] overflow-hidden border-[1.5px] border-cb-90 hover:border-eb-50 hover:shadow-container transition scroll-mt-24"
             >
-              <div className="relative w-full aspect-[16/10] bg-sg-cream">
+              <div className="relative w-full aspect-[16/10] bg-cb-95">
                 <Image
                   src={p.image}
                   alt={p.name}
@@ -124,24 +128,21 @@ export default function ProductsPage() {
                 />
               </div>
               <div className="p-6">
-                <p className="text-xs text-sg-gray font-medium mb-2">
+                <p className="text-xs text-muted font-medium mb-2">
                   {p.category}
                 </p>
-                <h2 className="text-2xl font-bold text-sg-charcoal mb-3">
+                <h2 className="text-2xl font-black text-ink mb-3 tracking-[-0.01em]">
                   {p.name}
                 </h2>
-                <p className="text-sg-charcoal mb-4">{p.description}</p>
+                <p className="text-ink mb-4">{p.description}</p>
                 <ul className="space-y-1.5">
                   {p.features.map((f) => (
                     <li
                       key={f}
-                      className="flex gap-2 text-sm text-sg-charcoal"
+                      className="flex gap-2 text-sm text-ink"
                     >
-                      <span
-                        className="text-sg-yellow-dark font-bold"
-                        aria-hidden
-                      >
-                        ✓
+                      <span className="inline-flex w-5 h-5 rounded-[5px] bg-eb-50 text-white items-center justify-center mt-0.5" aria-hidden>
+                        <Icon name="check" className="w-3.5 h-3.5" strokeWidth={4} />
                       </span>
                       <span>{f}</span>
                     </li>
@@ -153,22 +154,22 @@ export default function ProductsPage() {
         </div>
       </section>
 
-      <section className="bg-sg-charcoal">
-        <div className="max-w-3xl mx-auto px-6 md:px-8 py-16 text-center">
-          <h2 className="text-3xl font-bold text-white mb-4">표준 사양은 바로 구매</h2>
-          <p className="text-gray-300 mb-8">
-            네이버 스마트스토어에서 재고 확인 후 즉시 주문 가능합니다.
-          </p>
-          <a
-            href={siteConfig.smartStore}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-block px-8 py-4 bg-sg-yellow text-sg-charcoal font-bold rounded text-lg"
-          >
+      <section className="max-w-7xl mx-auto px-6 md:px-8 pb-4">
+        <div className="flex flex-col md:flex-row md:items-center justify-between gap-6 rounded-[20px] bg-cb-95 px-7 py-8 md:px-10">
+          <div className="flex items-center gap-4">
+            <span className="inline-flex w-12 h-12 rounded-xl bg-white text-eb-50 items-center justify-center"><Icon name="cart" className="w-6 h-6" /></span>
+            <div>
+              <p className="text-lg md:text-xl font-bold text-ink">표준 사양은 바로 구매</p>
+              <p className="text-muted text-sm md:text-base">네이버 스마트스토어에서 재고 확인 후 즉시 주문 가능합니다.</p>
+            </div>
+          </div>
+          <a href={siteConfig.smartStore} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center h-12 px-6 rounded-md border-2 border-eb-50 text-ink font-bold bg-white hover:bg-eb-95 transition">
             네이버 스마트스토어 바로가기
           </a>
         </div>
       </section>
+
+      <ConsultCta location="products_bottom" />
     </div>
   );
 }

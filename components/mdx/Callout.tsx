@@ -8,26 +8,26 @@ interface CalloutProps {
 }
 
 const styles = {
-  info: "bg-sg-cream border-l-4 border-sg-yellow",
-  cta: "bg-sg-charcoal text-white",
-  warning: "bg-sg-yellow-pale border-l-4 border-sg-yellow-dark",
+  info: "bg-cb-95 border-l-4 border-eb-50",
+  cta: "bg-gradient-to-br from-eb-20 to-eb-50 text-white",
+  warning: "bg-eb-95 border-l-4 border-eb-30",
 } as const;
 
 export function Callout({ variant = "info", title, children }: CalloutProps) {
   return (
     <aside
-      className={`not-prose my-8 rounded-xl p-6 md:p-8 ${styles[variant]}`}
+      className={`not-prose my-8 rounded-[20px] p-6 md:p-8 ${styles[variant]}`}
     >
       {title && (
         <p
           className={`text-sm font-bold uppercase tracking-wider mb-3 ${
-            variant === "cta" ? "text-sg-yellow" : "text-sg-yellow-dark"
+            variant === "cta" ? "text-cb-80" : "text-eb-50"
           }`}
         >
           {title}
         </p>
       )}
-      <div className={variant === "cta" ? "text-white" : "text-sg-charcoal"}>
+      <div className={variant === "cta" ? "text-white" : "text-ink"}>
         {children}
       </div>
     </aside>
@@ -53,12 +53,12 @@ export function ContactCta({
   return (
     <aside
       className={`not-prose my-10 rounded-2xl p-6 md:p-8 ${
-        isDark ? "bg-sg-charcoal" : "bg-sg-cream border-l-4 border-sg-yellow"
+        isDark ? "bg-gradient-to-br from-eb-20 to-eb-50" : "bg-cb-95 border-l-4 border-eb-50"
       }`}
     >
       <p
         className={`text-sm font-bold uppercase tracking-wider mb-4 ${
-          isDark ? "text-sg-yellow" : "text-sg-yellow-dark"
+          isDark ? "text-cb-80" : "text-eb-50"
         }`}
       >
         {headline}
@@ -68,12 +68,12 @@ export function ContactCta({
           <a
             href={`tel:${phone.replace(/-/g, "")}`}
             className={`inline-flex items-baseline gap-3 font-medium hover:underline ${
-              isDark ? "text-white hover:text-sg-yellow" : "text-sg-charcoal"
+              isDark ? "text-white hover:text-cb-90" : "text-ink"
             }`}
           >
             <span
               className={`text-xs font-bold w-14 ${
-                isDark ? "text-sg-yellow" : "text-sg-yellow-dark"
+                isDark ? "text-cb-80" : "text-eb-50"
               }`}
             >
               TEL
@@ -85,12 +85,12 @@ export function ContactCta({
           <a
             href={`mailto:${email}`}
             className={`inline-flex items-baseline gap-3 font-medium hover:underline break-all ${
-              isDark ? "text-white hover:text-sg-yellow" : "text-sg-charcoal"
+              isDark ? "text-white hover:text-cb-90" : "text-ink"
             }`}
           >
             <span
               className={`text-xs font-bold w-14 ${
-                isDark ? "text-sg-yellow" : "text-sg-yellow-dark"
+                isDark ? "text-cb-80" : "text-eb-50"
               }`}
             >
               EMAIL
@@ -104,12 +104,12 @@ export function ContactCta({
             target="_blank"
             rel="noopener noreferrer"
             className={`inline-flex items-baseline gap-3 font-medium hover:underline ${
-              isDark ? "text-white hover:text-sg-yellow" : "text-sg-charcoal"
+              isDark ? "text-white hover:text-cb-90" : "text-ink"
             }`}
           >
             <span
               className={`text-xs font-bold w-14 ${
-                isDark ? "text-sg-yellow" : "text-sg-yellow-dark"
+                isDark ? "text-cb-80" : "text-eb-50"
               }`}
             >
               STORE

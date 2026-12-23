@@ -10,14 +10,34 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        'sg-yellow': '#FFCD11',
-        'sg-yellow-dark': '#C99A00',
-        'sg-yellow-pale': '#FFF2CC',
-        'sg-charcoal': '#2D2D2D',
-        'sg-dark-gray': '#4A4A4A',
-        'sg-gray': '#767676',
-        'sg-pale-gray': '#E8E8E8',
-        'sg-cream': '#FAF8F3',
+        // Blue design system (Salesforce-inspired palette)
+        'eb-15': '#001E5B',
+        'eb-20': '#002775',
+        'eb-30': '#022AC0',
+        'eb-50': '#066AFE',
+        'eb-80': '#A8CBFF',
+        'eb-95': '#EDF4FF',
+        'cb-40': '#05628A',
+        'cb-68': '#00B3FF',
+        'cb-80': '#90D0FE',
+        'cb-90': '#CFE9FE',
+        'cb-95': '#EAF5FE',
+        ink: '#001E5B',
+        muted: '#3A4F7A',
+        brand: '#066AFE',
+        // Legacy tokens remapped to the blue system so older markup and MDX stay consistent
+        'sg-yellow': '#00B3FF',
+        'sg-yellow-dark': '#066AFE',
+        'sg-yellow-pale': '#EAF5FE',
+        'sg-charcoal': '#001E5B',
+        'sg-dark-gray': '#002775',
+        'sg-gray': '#3A4F7A',
+        'sg-pale-gray': '#CFE9FE',
+        'sg-cream': '#EAF5FE',
+      },
+      boxShadow: {
+        container: '0 8px 24px rgba(6,106,254,0.18)',
+        'container-lg': '0 16px 40px rgba(6,106,254,0.22)',
       },
       fontFamily: {
         sans: ['var(--font-pretendard)', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
@@ -46,7 +66,7 @@ const config: Config = {
               lineHeight: '1.4',
               paddingBottom: '0.5em',
               borderBottomWidth: '3px',
-              borderBottomColor: theme('colors.sg-yellow'),
+              borderBottomColor: theme('colors.cb-90'),
             },
             'h3': {
               marginTop: '2.25em',
