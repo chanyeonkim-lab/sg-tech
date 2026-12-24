@@ -9,12 +9,12 @@ import { ConsultCta, SectionHeading } from "@/components/ui/Section";
 export const metadata: Metadata = {
   title: "회사소개 · 자격 보유 전문가의 맞춤 분전반 제작",
   description:
-    "에스지기전(SG기전)은 서울 종로구 종로31길에 있는 분전반·철제/SUS 함체 맞춤 제작 업체입니다. 건축기사·전기기능사 자격을 보유한 박재영 대표가 설계와 제작을 직접 맡고, 국내산 인증 차단기와 KEC 기준 구조로 제작합니다.",
+    "건축기사·전기기능사 자격을 보유한 박재영 대표가 설계와 제작을 직접 맡는 서울 종로구의 분전반 맞춤 제작 업체입니다.",
   alternates: { canonical: "/about" },
   openGraph: {
     title: "회사소개 · 자격 보유 전문가의 맞춤 분전반 제작 | SG기전",
     description:
-      "서울 종로구의 분전반·철제/SUS 함체 맞춤 제작 업체. 건축기사·전기기능사 자격을 보유한 대표가 설계와 제작을 직접 맡습니다.",
+      "건축기사·전기기능사 자격을 보유한 박재영 대표가 설계와 제작을 직접 맡는 서울 종로구의 분전반 맞춤 제작 업체입니다.",
     url: `${siteConfig.url}/about`,
     images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "SG기전 맞춤 분전반 제작" }],
   },

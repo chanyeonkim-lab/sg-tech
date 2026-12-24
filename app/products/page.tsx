@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "제품 | SG기전",
     description:
-      "철제 분전반, SUS 스테인리스 분전함, 가설 분전반, 컨트롤박스. 1-3일 빠른 납기.",
+      "철제 분전반, SUS 스테인리스 분전함, 가설 분전반, 컨트롤박스를 사이즈와 설치 환경에 맞춰 제작합니다.",
     url: `${siteConfig.url}/products`,
     images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "SG기전 맞춤 분전반 제작" }],
   },

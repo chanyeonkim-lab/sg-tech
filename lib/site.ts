@@ -5,7 +5,7 @@ export const siteConfig = {
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.sg-powertech.com",
   locale: "ko_KR",
   description:
-    "에스지기전(SG기전)은 서울 종로구의 맞춤 분전반 제작 업체입니다. LED 전광판, 저수조, 상가, 오피스텔, 학교 등 용도에 맞춰 설계하고 철제·스테인리스·방수형 외함을 현장 규격으로 제작합니다. 국내산 인증 차단기, KEC 기준 구조.",
+    "서울 종로구 맞춤 분전반 제작 업체 SG기전입니다. 철제·스테인리스·방수형 분전반을 용도와 현장 규격에 맞춰 설계하고 제작합니다.",
   keywords: [
     "에스지기전",
     "에스지기전 분전반",

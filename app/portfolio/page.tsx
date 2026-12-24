@@ -12,12 +12,12 @@ import { ConsultCta } from "@/components/ui/Section";
 export const metadata: Metadata = {
   title: "분전반 납품 사례: 백화점·공공기관·오피스텔·저수시설",
   description:
-    "SG기전의 분전반·제어반 납품 사례입니다. 잠실 롯데백화점, 판교 현대백화점, 서울교통공사, 인천환경공단 송도 재이용시설, 목동 오피스텔, 한양여자대학교, LED 전광판 행사 현장의 크기·재질·차단기 구성을 정리했습니다.",
+    "백화점, 공공기관, 오피스텔, 저수 시설, 학교, LED 전광판 현장에 납품한 SG기전의 분전반·제어반 사례입니다. 현장별 크기, 재질, 차단기 구성을 소개합니다.",
   alternates: { canonical: "/portfolio" },
   openGraph: {
     title: "분전반 납품 사례: 백화점·공공기관·오피스텔·저수시설 | SG기전",
     description:
-      "백화점, 공공기관, 오피스텔, 저수시설, 학교, LED 전광판 현장의 분전반·제어반 납품 사례와 사양 요약.",
+      "백화점, 공공기관, 오피스텔, 저수 시설, 학교, LED 전광판 현장에 납품한 SG기전의 분전반·제어반 사례입니다. 현장별 크기, 재질, 차단기 구성을 소개합니다.",
     url: `${siteConfig.url}/portfolio`,
     images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "SG기전 분전반 납품 사례" }],
   },

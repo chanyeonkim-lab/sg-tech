@@ -18,7 +18,7 @@ import { pretendard } from "./fonts";
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
-    default: "맞춤 분전반 제작 · 철제/SUS 분전함 | SG기전(에스지기전)",
+    default: "SG기전(에스지기전) | 맞춤 분전반 제작",
     template: "%s | SG기전",
   },
   description:
@@ -41,12 +41,12 @@ export const metadata: Metadata = {
     locale: siteConfig.locale,
     url: siteConfig.url,
     siteName: siteConfig.name,
-    title: "맞춤 분전반 제작 · 철제/SUS 분전함 | SG기전(에스지기전)",
+    title: "SG기전(에스지기전) | 맞춤 분전반 제작",
     description: siteConfig.description,
   },
   twitter: {
     card: "summary_large_image",
-    title: "맞춤 분전반 제작 · 철제/SUS 분전함 | SG기전(에스지기전)",
+    title: "SG기전(에스지기전) | 맞춤 분전반 제작",
     description: siteConfig.description,
   },
   robots: {
