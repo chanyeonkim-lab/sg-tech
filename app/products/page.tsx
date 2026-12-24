@@ -3,7 +3,6 @@ import Image from "next/image";
 import { PageHero } from "@/components/PageHero";
 import { JsonLd } from "@/components/seo/JsonLd";
 import {
-  breadcrumbSchema,
   collectionPageSchema,
   productItemListSchema,
 } from "@/components/seo/schemas";
@@ -22,6 +21,7 @@ export const metadata: Metadata = {
     description:
       "철제 분전반, SUS 스테인리스 분전함, 가설 분전반, 컨트롤박스. 1-3일 빠른 납기.",
     url: `${siteConfig.url}/products`,
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "SG기전 맞춤 분전반 제작" }],
   },
 };
 
@@ -32,10 +32,10 @@ const products = [
     category: "분전반",
     image: "/images/product-main.jpg",
     description:
-      "LS 차단기 등 국산 부품을 표준으로 사용하며, 회로 구성과 배선 정리를 정밀하게 진행합니다.",
+      "LS ELECTRIC, HD현대일렉트릭, 미러바, 상도 등 국내산 인증 차단기를 표준으로 사용하며, 회로 구성과 배선 정리를 정밀하게 진행합니다.",
     features: [
       "700mm–1500mm 사이즈 맞춤",
-      "국산 차단기 표준",
+      "국내산 인증 차단기 표준",
       "실내 배전반·세대분전반 등 범용",
     ],
   },
@@ -91,10 +91,6 @@ export default function ProductsPage() {
             description:
               "철제 분전반, SUS 스테인리스 분전함, 가설 분전반, 컨트롤박스. 사이즈·회로 수·설치 환경에 맞춰 맞춤 제작합니다.",
           }),
-          breadcrumbSchema([
-            { name: "홈", url: "/" },
-            { name: "제품", url: "/products" },
-          ]),
           productItemListSchema(
             products.map((p) => ({ ...p, offerUrl: siteConfig.smartStore })),
           ),

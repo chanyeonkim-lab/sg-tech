@@ -3,7 +3,7 @@ import { getBlogPosts } from "@/lib/posts";
 import { PostCard } from "@/components/blog/PostCard";
 import { Breadcrumb } from "@/components/blog/Breadcrumb";
 import { JsonLd } from "@/components/seo/JsonLd";
-import { blogSchema, breadcrumbSchema } from "@/components/seo/schemas";
+import { blogSchema } from "@/components/seo/schemas";
 import { siteConfig } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -16,6 +16,7 @@ export const metadata: Metadata = {
     description:
       "분전반·분전함 시공 노하우, 실제 납품 사례, KEC·KS 규정 해설을 정리합니다.",
     url: `${siteConfig.url}/blog`,
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "SG기전 맞춤 분전반 제작" }],
   },
 };
 
@@ -37,10 +38,6 @@ export default function BlogIndexPage() {
               updated: p.updated,
             })),
           }),
-          breadcrumbSchema([
-            { name: "홈", url: "/" },
-            { name: "블로그", url: "/blog" },
-          ]),
         ]}
       />
       <Breadcrumb

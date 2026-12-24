@@ -18,6 +18,7 @@ export const metadata: Metadata = {
     description:
       "학교·기업·관공서 전기설비팀 담당자를 위한 KEC 규격 맞춤 분전반. 도면·사양서·비교 견적 지원, 대량 발주 즉시 대응.",
     url: `${siteConfig.url}/institutional-supply`,
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "SG기전 맞춤 분전반 제작" }],
   },
 };
 
@@ -48,7 +49,7 @@ const supplyCaseGroups = [
         title: "인천환경공단 송도 재이용시설 배수펌프 제어반",
         summary:
           "SUS304 함체에 수위 감지·알람과 누전 경보 기능을 구성했습니다. LS ELECTRIC 기기를 사용하고 승인도서 12종 준비를 함께 진행했습니다.",
-        href: "/blog/2026-09-24-songdo-sewage-pump-sus-panel",
+        href: "/portfolio/2026-09-24-songdo-sewage-pump-sus-panel",
       },
       {
         title: "서울교통공사 관제센터 CCTV 제어함체",
@@ -71,7 +72,7 @@ const supplyCaseGroups = [
         title: "판교 현대백화점 입점 매장 분전반",
         summary:
           "입점 식당의 주방용·홀용 분전반 2면을 제작했습니다. 승인도면과 HD현대일렉트릭 지정 차단기를 반영해 용도별로 회로를 구성했습니다.",
-        href: "/blog/2026-09-08-pangyo-hyundai-restaurant-panel",
+        href: "/portfolio/2026-09-08-pangyo-hyundai-restaurant-panel",
       },
     ],
   },
@@ -91,7 +92,7 @@ const processSteps = [
   {
     step: "03",
     title: "자체 공장 제작",
-    desc: "CNC 레이저 가공 · 분체 도장 · 정품 차단기 조립 · KEC 준수 회로 구성.",
+    desc: "CNC 레이저 가공 · 분체 도장 · 국내산 인증 차단기 조립 · KEC 준수 회로 구성.",
   },
   {
     step: "04",
@@ -110,8 +111,8 @@ const trustPoints = [
     desc: "한국전기설비규정 및 한국산업표준에 부합하는 재료·부품·시공 절차",
   },
   {
-    title: "공인 정품 차단기 100% 사용",
-    desc: "LS일렉트릭 등 공인된 제조사의 정품 차단기만 사용. OEM·저가형 제외",
+    title: "국내산 인증 차단기 사용",
+    desc: "LS ELECTRIC, HD현대일렉트릭, 미러바, 상도 등 국내산 인증 차단기를 취급합니다.",
   },
   {
     title: "다양한 특수 목적 납품 경험",

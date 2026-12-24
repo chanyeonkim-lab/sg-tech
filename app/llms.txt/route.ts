@@ -7,10 +7,18 @@ export function GET() {
 
 > ${siteConfig.description}
 
-한국 B2B 다목적 분전반·철제/SUS 박스 맞춤 제조업체.
-대형 LED 전광판, 쇼핑몰 매장, 야외 팝업스토어, 대학교 등 기관,
-대형 상가 건물, 수조 펌프 제어반, 소방자재 보관함, 초대형 박스까지
-다양한 산업·환경에 KEC 규격 준수 제품을 공급합니다.
+SG기전(에스지기전)은 서울 종로구에 있는 분전반·철제/SUS 함체 맞춤 제작 업체입니다.
+건축기사·전기기능사 자격을 보유한 ${siteConfig.author.name} 대표가 설계와 제작을 직접 맡습니다.
+LED 전광판, 외부 축제, 저수조, 상가, 오피스텔, 학교 등 용도에 맞춰 회로를 설계하고
+철제·스테인리스·방수형 외함을 현장 규격에 맞춰 제작합니다.
+
+## 회사 정보
+
+- 상호: SG기전 (에스지기전)
+- 대표: ${siteConfig.author.name} (${siteConfig.author.credentials.join(", ")})
+- 주소: ${siteConfig.displayAddress}
+- 취급 차단기: ${siteConfig.breakerBrands.join(", ")} (국내산 인증 차단기)
+- 배송: 서울 시내 당일 배송 가능
 
 ## 사업 영역
 
@@ -25,7 +33,7 @@ ${siteConfig.categories.map((c) => `- ${c}`).join("\n")}
 ## 제품·서비스
 
 - [제품 카테고리](${siteConfig.url}/products): 철제 분전반, SUS 스테인리스 분전함, 가설 분전반, 컨트롤박스
-- [납품 사례](${siteConfig.url}/portfolio)
+- [납품 사례](${siteConfig.url}/portfolio): 백화점, 공공기관, 오피스텔, 저수 시설, 학교, LED 전광판 현장
 - [회사 소개](${siteConfig.url}/about)
 
 ## 문의
@@ -48,7 +56,7 @@ ${siteConfig.categories.map((c) => `- ${c}`).join("\n")}
 - 국가 자격증 보유 전문 인력 (건축기사, 전기기능사)
 - KS·KEC(한국전기설비규정) 규격 준수
 - 자체 공장 직접 생산 (외주 없음)
-- LS일렉트릭 등 공인 정품 차단기 100% 사용
+- 국내산 인증 차단기 사용 (LS ELECTRIC, HD현대일렉트릭, 미러바, 상도)
 `;
 
   return new Response(body, {

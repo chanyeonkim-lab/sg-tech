@@ -7,7 +7,7 @@ import { siteConfig } from "@/lib/site";
 
 const facts = [
   { icon: "shield", title: "KEC 기준 부합", desc: "국내 전기안전기준 구조" },
-  { icon: "badge", title: "KC인증 차단기", desc: "LS · HD현대 · 상도" },
+  { icon: "badge", title: "국내산 인증 차단기", desc: "LS · 현대 · 미러바 · 상도" },
   { icon: "user", title: "자격 보유 전문가", desc: "건축기사 · 전기기능사" },
   { icon: "pin", title: "서울 당일 배송", desc: "종로구 소재" },
 ];
@@ -29,12 +29,12 @@ const steps = [
 ];
 
 const cases = [
-  { icon: "bldg", sector: "오피스텔 · 상가", title: "목동 상가 오피스텔", desc: "노후 배수펌프 제어판넬 교체", href: "/blog/2026-09-02-mokdong-drainage-pump-control-panel" },
-  { icon: "water", sector: "저수 시설", title: "송도 재이용시설", desc: "SUS304 배수펌프 제어반", href: "/blog/2026-09-24-songdo-sewage-pump-sus-panel" },
+  { icon: "bldg", sector: "오피스텔 · 상가", title: "목동 상가 오피스텔", desc: "노후 배수펌프 제어판넬 교체", href: "/portfolio/2026-09-02-mokdong-drainage-pump-control-panel" },
+  { icon: "water", sector: "저수 시설", title: "송도 재이용시설", desc: "SUS304 배수펌프 제어반", href: "/portfolio/2026-09-24-songdo-sewage-pump-sus-panel" },
   { icon: "store", sector: "백화점", title: "잠실 롯데백화점 · 판교 현대백화점", desc: "입점 매장 분전반, 아크릴 차폐판", href: "/portfolio/2026-10-31-jamsil-lotte-meal-bakery-panel" },
   { icon: "gov", sector: "공공기관", title: "서울교통공사 관제센터", desc: "CCTV 제어함체 10대", href: "/portfolio/2026-09-25-seoul-metro-tps-case" },
   { icon: "screen", sector: "LED 전광판", title: "아울렛 크리스마스 행사", desc: "SMPS 분전반, 3일 제작", href: "/portfolio/2026-12-06-led-signboard-smps-panel" },
-  { icon: "school", sector: "학교", title: "한양여자대학교 교내 카페", desc: "LS ELECTRIC 차단기 분전반", href: "/blog/2026-09-23-hanyang-univ-cafe-panel" },
+  { icon: "school", sector: "학교", title: "한양여자대학교 교내 카페", desc: "LS ELECTRIC 차단기 분전반", href: "/portfolio/2026-09-23-hanyang-univ-cafe-panel" },
 ];
 
 const mu = "text-[color:var(--mu)]";
@@ -116,25 +116,25 @@ const stackItems: StackItem[] = [
     ),
   },
   {
-    title: "KEC 기준 · KC인증 차단기",
+    title: "KEC 기준 · 국내산 인증 차단기",
     label: "03 · SAFETY",
     tone: "white",
     body: (
       <div className="flex flex-col lg:flex-row gap-8 lg:gap-10 h-full">
         <div className="lg:flex-[1.1]">
-          <h3 className="text-[28px] md:text-[40px] font-black leading-[1.2] tracking-[-0.02em] mb-5 break-keep">안전 기준에 맞춘 구조,<br />KC인증 차단기</h3>
+          <h3 className="text-[28px] md:text-[40px] font-black leading-[1.2] tracking-[-0.02em] mb-5 break-keep">안전 기준에 맞춘 구조,<br />국내산 인증 차단기</h3>
           <p className={`text-base md:text-lg leading-[1.7] max-w-[470px] break-keep ${mu}`}>
-            한국전기설비규정(KEC) 등 국내 전기안전기준에 부합하는 구조로 제작합니다. 차단기는 KC인증 제품을 적용합니다.
+            한국전기설비규정(KEC) 등 국내 전기안전기준에 부합하는 구조로 제작합니다. 차단기는 LS ELECTRIC, HD현대일렉트릭, 미러바, 상도 등 국내산 인증 제품을 취급합니다.
           </p>
           <div className="flex flex-wrap gap-2.5 mt-7">
-            {["LS ELECTRIC", "HD현대일렉트릭", "상도"].map((b) => (
+            {siteConfig.breakerBrands.map((b) => (
               <span key={b} className="px-4 py-2.5 rounded-lg border-[1.5px] border-cb-90 font-bold text-[15px]">{b}</span>
             ))}
           </div>
         </div>
         <div className="hidden lg:flex lg:flex-[0.9] items-center justify-center">
           <div className="h-[360px] w-[340px] rounded-[20px] bg-cb-95 flex items-center justify-center">
-            <Image src="/images/home-panel-square.png" alt="KC인증 차단기를 적용한 분전반 내부" width={569} height={631} className="h-[320px] w-auto" sizes="300px" />
+            <Image src="/images/home-panel-square.png" alt="국내산 인증 차단기와 동부스바, 투명 아크릴 차폐판을 적용한 분전반 내부" width={569} height={631} className="h-[320px] w-auto" sizes="300px" />
           </div>
         </div>
       </div>
@@ -199,8 +199,10 @@ export default function Home() {
       <section className="bg-gradient-to-b from-white to-cb-95 overflow-hidden">
         <div className="max-w-7xl mx-auto px-6 md:px-8 pt-14 pb-20 md:pt-24 md:pb-28 grid grid-cols-1 lg:grid-cols-[1.15fr_0.85fr] gap-12 lg:gap-10 items-center">
           <div>
-            <Kicker>Purpose-built · Site-fit panels</Kicker>
-            <h1 className="mt-5 mb-6 text-[40px] leading-[1.12] md:text-[68px] lg:text-[72px] md:leading-[1.08] font-black tracking-[-0.03em] text-ink break-keep">
+            <h1 className="mb-6 text-[40px] leading-[1.12] md:text-[68px] lg:text-[72px] md:leading-[1.08] font-black tracking-[-0.03em] text-ink break-keep">
+              <span className="block mb-5 text-xs md:text-[13px] font-bold tracking-[0.12em] text-eb-50 leading-normal">
+                맞춤 분전반 · 철제/SUS 분전함 제작
+              </span>
               용도에 맞춰 설계하고
               <br />
               <em className="not-italic text-eb-50">현장에 맞춰</em> 만듭니다
@@ -228,7 +230,7 @@ export default function Home() {
           <div className="relative h-[440px] md:h-[560px] rounded-[32px] bg-gradient-to-br from-white to-cb-90 shadow-container flex items-end justify-center pt-10">
             <Image
               src="/images/home-panel-tall.png"
-              alt="SG기전이 제작한 분전반"
+              alt="SG기전이 제작한 철제 분전반 내부, 메인 차단기와 분기 차단기, 동부스바 배치"
               width={420}
               height={678}
               priority
@@ -237,7 +239,7 @@ export default function Home() {
             />
             {[
               { icon: "shield", text: "KEC 기준 구조", pos: "left-3 md:-left-7 top-16 md:top-[110px]" },
-              { icon: "badge", text: "KC인증 차단기", pos: "right-3 md:-right-6 top-44 md:top-[250px]" },
+              { icon: "badge", text: "국내산 인증 차단기", pos: "right-3 md:-right-6 top-44 md:top-[250px]" },
               { icon: "ruler", text: "현장 맞춤 사이즈", pos: "left-3 md:-left-2.5 bottom-12 md:bottom-[70px]" },
             ].map((f) => (
               <div key={f.text} className={`absolute ${f.pos} flex items-center gap-2.5 bg-white rounded-xl px-4 py-3 font-bold text-sm md:text-[15px] text-ink shadow-container`}>

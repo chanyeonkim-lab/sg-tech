@@ -5,7 +5,7 @@ export const siteConfig = {
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.sg-powertech.com",
   locale: "ko_KR",
   description:
-    "에스지기전(SG기전) - 분전반·철제/SUS 박스 다목적 맞춤 제작 전문. 대형 LED 전광판·쇼핑몰 매장·야외 팝업스토어·대학교 등 기관·대형 상가·수조 펌프 제어반부터 소방자재 보관함·초대형 박스까지 자체 공장 직접 생산, 1-3일 빠른 납기.",
+    "에스지기전(SG기전)은 서울 종로구의 맞춤 분전반 제작 업체입니다. LED 전광판, 저수조, 상가, 오피스텔, 학교 등 용도에 맞춰 설계하고 철제·스테인리스·방수형 외함을 현장 규격으로 제작합니다. 국내산 인증 차단기, KEC 기준 구조.",
   keywords: [
     "에스지기전",
     "에스지기전 분전반",
@@ -33,16 +33,18 @@ export const siteConfig = {
   email: "jaeyoung@sg-powertech.com",
   address: {
     country: "KR",
-    streetAddress: "",
-    addressLocality: "",
-    addressRegion: "",
+    streetAddress: "종로31길 26-8 1층",
+    addressLocality: "종로구",
+    addressRegion: "서울특별시",
     postalCode: "",
   },
   geo: {
     latitude: "",
     longitude: "",
   },
-  openingHours: [] as string[],
+  openingHours: ["Mo,Tu,We,Th,Fr 09:00-18:00"] as string[],
+  displayAddress: "서울 종로구 종로31길 26-8 1층 에스지기전",
+  breakerBrands: ["LS ELECTRIC", "HD현대일렉트릭", "미러바", "상도"],
   areaServed: "KR",
   logo: "/logo.png",
   defaultOgImage: "/opengraph-image",

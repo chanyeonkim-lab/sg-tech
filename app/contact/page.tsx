@@ -16,6 +16,7 @@ export const metadata: Metadata = {
     description:
       "맞춤 견적, 도면 검토, 기술 문의. 24시간 안에 답변드립니다.",
     url: `${siteConfig.url}/contact`,
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "SG기전 맞춤 분전반 제작" }],
   },
 };
 
@@ -45,6 +46,15 @@ const channels = [
     note: "표준 사양 즉시 구매",
     icon: "cart",
     accent: "bg-eb-95 text-eb-50",
+    external: true,
+  },
+  {
+    label: "주소",
+    value: siteConfig.displayAddress,
+    href: "https://map.naver.com/p/search/" + encodeURIComponent("서울 종로구 종로31길 26-8"),
+    note: "서울 시내 당일 배송 가능",
+    icon: "pin",
+    accent: "bg-cb-95 text-eb-50",
     external: true,
   },
 ];

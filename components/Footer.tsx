@@ -53,9 +53,13 @@ export function Footer() {
                   <span className="font-bold">{siteConfig.email}</span>
                 </a>
               </li>
-              <li className="inline-flex items-center gap-3 text-cb-90">
+              <li className="flex items-start gap-3 text-cb-90">
                 <Icon name="pin" className="w-5 h-5 text-cb-80" />
-                서울 종로구 · 서울 시내 당일 배송 가능
+                <span>
+                  {siteConfig.displayAddress}
+                  <br />
+                  서울 시내 당일 배송 가능
+                </span>
               </li>
             </ul>
             <p className="mt-4 text-xs text-cb-80">평일 09:00–18:00</p>

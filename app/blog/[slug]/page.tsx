@@ -9,7 +9,6 @@ import { RelatedPosts } from "@/components/blog/RelatedPosts";
 import { JsonLd } from "@/components/seo/JsonLd";
 import {
   blogPostingSchema,
-  breadcrumbSchema,
   faqPageSchema,
   howToSchema,
 } from "@/components/seo/schemas";
@@ -87,11 +86,6 @@ export default function BlogPostPage({ params }: Params) {
             permalink: post.permalink,
             isCaseStudy: isCase,
           }),
-          breadcrumbSchema([
-            { name: "홈", url: "/" },
-            collection,
-            { name: post.title, url: post.permalink },
-          ]),
           ...(faqs.length > 0 ? [faqPageSchema(faqs, postUrl)] : []),
           ...(post.howto
             ? [

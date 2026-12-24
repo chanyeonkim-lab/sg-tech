@@ -7,6 +7,26 @@ const nextConfig = {
         destination: "/portfolio/2026-09-25-seoul-metro-tps-case",
         permanent: true,
       },
+      {
+        source: "/blog/2026-09-24-songdo-sewage-pump-sus-panel",
+        destination: "/portfolio/2026-09-24-songdo-sewage-pump-sus-panel",
+        permanent: true,
+      },
+      {
+        source: "/blog/2026-09-23-hanyang-univ-cafe-panel",
+        destination: "/portfolio/2026-09-23-hanyang-univ-cafe-panel",
+        permanent: true,
+      },
+      {
+        source: "/blog/2026-09-08-pangyo-hyundai-restaurant-panel",
+        destination: "/portfolio/2026-09-08-pangyo-hyundai-restaurant-panel",
+        permanent: true,
+      },
+      {
+        source: "/blog/2026-09-02-mokdong-drainage-pump-control-panel",
+        destination: "/portfolio/2026-09-02-mokdong-drainage-pump-control-panel",
+        permanent: true,
+      },
     ];
   },
   webpack: (config) => {

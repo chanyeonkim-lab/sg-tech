@@ -1,21 +1,22 @@
 import type { Metadata } from "next";
 import { PageHero } from "@/components/PageHero";
 import { JsonLd } from "@/components/seo/JsonLd";
-import { aboutPageSchema, breadcrumbSchema } from "@/components/seo/schemas";
+import { aboutPageSchema } from "@/components/seo/schemas";
 import { siteConfig } from "@/lib/site";
 import { Icon } from "@/components/ui/Icon";
 import { ConsultCta, SectionHeading } from "@/components/ui/Section";
 
 export const metadata: Metadata = {
-  title: "회사소개",
+  title: "회사소개 · 자격 보유 전문가의 맞춤 분전반 제작",
   description:
-    "에스지기전(SG기전) - 대형 LED 전광판·쇼핑몰 매장·야외 팝업스토어·대학교 등 기관·대형 상가 건물·수조 펌프 제어반, 소방자재 보관함·초대형 박스까지 다목적 분전반·철제/SUS 박스 맞춤 제작. 국가 자격증 보유 전문 인력, KS·KEC 규격 준수.",
+    "에스지기전(SG기전)은 서울 종로구 종로31길에 있는 분전반·철제/SUS 함체 맞춤 제작 업체입니다. 건축기사·전기기능사 자격을 보유한 박재영 대표가 설계와 제작을 직접 맡고, 국내산 인증 차단기와 KEC 기준 구조로 제작합니다.",
   alternates: { canonical: "/about" },
   openGraph: {
-    title: "회사소개 | SG기전",
+    title: "회사소개 · 자격 보유 전문가의 맞춤 분전반 제작 | SG기전",
     description:
-      "다목적 분전반·철제/SUS 박스 맞춤 제작 경력. LED 전광판·쇼핑몰·팝업스토어·기관·상가·수조 펌프·소방자재 보관함·초대형 박스 납품.",
+      "서울 종로구의 분전반·철제/SUS 함체 맞춤 제작 업체. 건축기사·전기기능사 자격을 보유한 대표가 설계와 제작을 직접 맡습니다.",
     url: `${siteConfig.url}/about`,
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "SG기전 맞춤 분전반 제작" }],
   },
 };
 
@@ -35,8 +36,8 @@ const experienceAreas = [
 
 const highlights = [
   {
-    title: "100% KS 정품 자재 적용",
-    body: "LS일렉트릭 등 100% KS 인증 정품 차단기와 정규격 동(구리) 부스바만을 사용하여 발열 및 차단기 오작동을 근본적으로 차단합니다.",
+    title: "국내산 인증 차단기 · 정규격 부스바",
+    body: "LS ELECTRIC, HD현대일렉트릭, 미러바, 상도 등 국내산 인증 차단기와 정규격 동(구리) 부스바를 사용합니다. 부하에 맞는 용량을 선정해 발열과 차단기 오작동 위험을 줄입니다.",
   },
   {
     title: "검사 대비 완벽 세팅",
@@ -44,7 +45,7 @@ const highlights = [
   },
   {
     title: "벽체 파손 없는 1:1 맞춤 속체 교체",
-    body: "기존 외함 구조는 그대로 유지한 채 내부 속판(속체)만 1:1로 맞춤 제작·교체하여 공사 비용과 시간을 최대 80% 절감해 드립니다.",
+    body: "기존 외함 구조는 그대로 유지한 채 내부 속판(속체)만 1:1로 맞춤 제작·교체해 벽체 공사 없이 교체할 수 있도록 돕습니다.",
   },
   {
     title: "도면 없이도 빠른 견적",
@@ -66,21 +67,45 @@ export default function AboutPage() {
       <JsonLd
         data={[
           aboutPageSchema(),
-          breadcrumbSchema([
-            { name: "홈", url: "/" },
-            { name: "회사소개", url: "/about" },
-          ]),
         ]}
       />
       <PageHero
         kicker="About SG기전"
         title="분전반 전문 제조업체, SG기전(에스지기전)"
-        subtitle="철제 분전반, SUS 스테인리스 분전함, 가설 분전반, 컨트롤박스를 자체 공장에서 직접 맞춤 제작합니다."
+        subtitle="SG기전(에스지기전)은 서울 종로구에 있는 분전반·철제/SUS 함체 맞춤 제작 업체입니다. 건축기사와 전기기능사 자격을 보유한 박재영 대표가 설계와 제작을 직접 맡습니다."
         breadcrumb={[
           { name: "홈", url: "/" },
           { name: "회사소개", url: "/about" },
         ]}
       />
+
+
+      <section className="max-w-7xl mx-auto px-6 md:px-8 pt-20 md:pt-24">
+        <div className="grid grid-cols-1 lg:grid-cols-[1.1fr_0.9fr] gap-8 lg:gap-12 items-start">
+          <div>
+            <SectionHeading kicker="Company" title="SG기전 한눈에 보기" className="!mb-6" />
+            <p className="text-base md:text-lg leading-[1.8] text-muted break-keep">
+              SG기전은 분전반, 제어반, 철제·스테인리스 함체를 용도와 현장 규격에 맞춰 설계하고 제작합니다. LED 전광판, 저수조 펌프, 백화점 입점 매장, 공공기관 제어함체, 오피스텔 기계실 등 다양한 현장에 납품했습니다. 차단기는 {siteConfig.breakerBrands.join(", ")} 등 국내산 인증 제품을 취급합니다.
+            </p>
+          </div>
+          <dl className="rounded-[20px] border-[1.5px] border-cb-90 bg-white divide-y divide-cb-90">
+            {[
+              { k: "상호", v: "SG기전 (에스지기전)" },
+              { k: "대표", v: `${siteConfig.author.name} · ${siteConfig.author.credentials.join(" · ")} 자격 보유` },
+              { k: "주소", v: siteConfig.displayAddress },
+              { k: "주요 제품", v: "분전반, 제어반, 철제/SUS 함체, 가설 분전반, 컨트롤박스" },
+              { k: "취급 차단기", v: siteConfig.breakerBrands.join(", ") },
+              { k: "배송", v: "서울 시내 당일 배송 가능" },
+              { k: "연락처", v: `010-4437-4540 · ${siteConfig.email}` },
+            ].map((r) => (
+              <div key={r.k} className="grid grid-cols-[96px_1fr] gap-4 px-6 py-4 text-[15px]">
+                <dt className="font-bold text-eb-50">{r.k}</dt>
+                <dd className="text-ink break-keep break-all sm:break-keep">{r.v}</dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+      </section>
 
       <section className="max-w-7xl mx-auto px-6 md:px-8 py-20 md:py-24">
         <SectionHeading kicker="Strengths" title="SG기전이 지키는 제작 기준" />
