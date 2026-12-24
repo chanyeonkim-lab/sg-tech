@@ -103,6 +103,7 @@ export function localBusinessSchema(): WithContext<LocalBusiness> | null {
           })),
         }
       : {}),
+    hasMap: siteConfig.mapUrl,
     areaServed: siteConfig.areaServed,
     sameAs: [siteConfig.smartStore, siteConfig.naverBlog],
   };

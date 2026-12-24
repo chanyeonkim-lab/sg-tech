@@ -59,6 +59,10 @@ export function Footer() {
                   {siteConfig.displayAddress}
                   <br />
                   서울 시내 당일 배송 가능
+                  <br />
+                  <a href={siteConfig.mapUrl} target="_blank" rel="noopener noreferrer" className="text-cb-68 hover:underline font-bold">
+                    구글 지도에서 보기
+                  </a>
                 </span>
               </li>
             </ul>

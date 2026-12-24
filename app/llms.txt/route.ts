@@ -16,7 +16,8 @@ LED 전광판, 외부 축제, 저수조, 상가, 오피스텔, 학교 등 용도
 
 - 상호: SG기전 (에스지기전)
 - 대표: ${siteConfig.author.name} (${siteConfig.author.credentials.join(", ")})
-- 주소: ${siteConfig.displayAddress}
+- 주소: ${siteConfig.displayAddress} (우편번호 ${siteConfig.address.postalCode})
+- 지도: ${siteConfig.mapUrl}
 - 취급 차단기: ${siteConfig.breakerBrands.join(", ")} (국내산 인증 차단기)
 - 배송: 서울 시내 당일 배송 가능
 
