@@ -180,7 +180,7 @@ export default function PortfolioPage() {
       <PageHero
         kicker="Cases"
         title="분전반 납품 사례"
-        subtitle="오피스텔, 저수 시설, 백화점, 공공기관, 학교, LED 전광판 현장에 납품한 분전반과 제어반입니다. 현장별 크기, 재질, 차단기 구성을 정리했습니다."
+        subtitle="백화점, 공공기관, 오피스텔, 저수 시설, 학교, LED 전광판까지. SG기전이 직접 설계하고 제작해 납품한 분전반과 제어반을 소개합니다. 현장마다 다른 설치 환경과 용도에 맞춰 정한 크기, 재질, 차단기 구성을 사례별로 확인해 보세요."
         breadcrumb={[
           { name: "홈", url: "/" },
           { name: "납품 사례", url: "/portfolio" },
@@ -216,9 +216,10 @@ export default function PortfolioPage() {
       <section className="max-w-7xl mx-auto px-6 md:px-8 py-16">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           {projects.map((c) => (
-            <article
+            <a
               key={c.title}
-              className="bg-white rounded-[20px] overflow-hidden border-[1.5px] border-cb-90 hover:border-eb-50 hover:shadow-container transition"
+              href={c.href}
+              className="group block bg-white rounded-[20px] overflow-hidden border-[1.5px] border-cb-90 hover:border-eb-50 hover:shadow-container hover:-translate-y-[3px] transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-eb-50"
             >
               <div className="relative w-full aspect-[16/10] bg-cb-95">
                 {c.image ? <Image
@@ -254,16 +255,11 @@ export default function PortfolioPage() {
                     </span>
                   ))}
                 </div>
-                {c.href && (
-                  <a
-                    href={c.href}
-                    className="inline-flex items-center gap-1 text-sm font-bold text-eb-50 hover:underline"
-                  >
-                    상세 사례 보기 →
-                  </a>
-                )}
+                <span className="inline-flex items-center gap-1 text-sm font-bold text-eb-50 group-hover:underline">
+                  상세 사례 보기 →
+                </span>
               </div>
-            </article>
+            </a>
           ))}
         </div>
       </section>

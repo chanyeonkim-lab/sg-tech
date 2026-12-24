@@ -156,26 +156,21 @@ export default function InstitutionalSupplyPage() {
               </h3>
               <div className="space-y-4">
                 {group.cases.map((item) => (
-                  <article
+                  <Link
                     key={item.href}
-                    className="p-7 bg-white rounded-[20px] border-[1.5px] border-cb-90 hover:border-eb-50 hover:shadow-container transition"
+                    href={item.href}
+                    className="group block p-7 bg-white rounded-[20px] border-[1.5px] border-cb-90 hover:border-eb-50 hover:shadow-container hover:-translate-y-[3px] transition"
                   >
-                    <h4 className="font-bold text-ink mb-3">
-                      <Link href={item.href} className="hover:underline">
-                        {item.title}
-                      </Link>
+                    <h4 className="font-bold text-ink mb-3 group-hover:text-eb-50">
+                      {item.title}
                     </h4>
                     <p className="text-sm text-ink leading-relaxed mb-4">
                       {item.summary}
                     </p>
-                    <Link
-                      href={item.href}
-                      aria-label={`${item.title} 자세히 보기`}
-                      className="text-sm font-medium text-eb-50 hover:underline"
-                    >
+                    <span className="text-sm font-medium text-eb-50 group-hover:underline">
                       사례 자세히 보기 →
-                    </Link>
-                  </article>
+                    </span>
+                  </Link>
                 ))}
               </div>
             </div>

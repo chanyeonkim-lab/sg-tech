@@ -105,7 +105,7 @@ export function StackCards({ items }: { items: StackItem[] }) {
             "--line": t.line,
             background: t.bg,
             color: t.fg,
-            top: `${TOP + i * HEADER}px`,
+            "--stick-top": `${TOP + i * HEADER}px`,
           } as CSSProperties;
           return (
             <article
@@ -114,7 +114,7 @@ export function StackCards({ items }: { items: StackItem[] }) {
                 refs.current[i] = el;
               }}
               style={style}
-              className="relative md:sticky mb-6 md:mb-14 md:h-[540px] rounded-[28px] overflow-hidden origin-top shadow-[0_-10px_40px_rgba(0,30,91,0.16)] will-change-transform"
+              className="relative md:sticky md:top-[var(--stick-top)] mb-6 md:mb-14 md:h-[540px] rounded-[28px] overflow-hidden origin-top shadow-[0_-10px_40px_rgba(0,30,91,0.16)] will-change-transform"
             >
               <header
                 className="h-[60px] md:h-[68px] flex items-center justify-between px-6 md:px-9 font-bold text-[15px] md:text-[17px] border-b"

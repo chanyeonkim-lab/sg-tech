@@ -82,8 +82,8 @@ const stackItems: StackItem[] = [
         <div className="lg:flex-[0.9] flex items-center">
           <div className="grid grid-cols-2 gap-3 w-full">
             {uses.map((u) => (
-              <span key={u.label} className="flex items-center gap-3 px-5 py-4 rounded-[14px] bg-white/10 font-bold text-base md:text-[17px]">
-                <Icon name={u.icon} className="w-7 h-7 text-cb-68" />
+              <span key={u.label} className="flex items-center gap-2.5 md:gap-3 px-4 md:px-5 py-4 rounded-[14px] bg-white/10 font-bold text-[15px] md:text-[17px] whitespace-nowrap">
+                <Icon name={u.icon} className="w-6 h-6 md:w-7 md:h-7 shrink-0 text-cb-68" />
                 {u.label}
               </span>
             ))}
