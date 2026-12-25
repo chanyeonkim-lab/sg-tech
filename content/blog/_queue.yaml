@@ -1,5 +1,5 @@
 version: 1
-next_index: 30
+next_index: 31
 last_curated_index: 24
 topics:
 - slug: breaker-rating-cable-order
@@ -364,7 +364,8 @@ topics:
   - 공장 증설 분전반
   - 분전반 증설
   - 예비 회로
-  status: pending
+  status: done
+  published_slug: 2026-12-25-factory-line-expansion-panel-order
 - slug: damaged-terminal-panel-consultation
   title: 분전반 타는 냄새·변색을 발견했다면 전문 점검과 제작 상담에 무엇을 전달하나요?
   segment: 시설관리자
